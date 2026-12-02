@@ -143,6 +143,11 @@
 
   function go(name, focusId) {
     Object.keys(steps).forEach(function (k) { steps[k].hidden = k !== name })
+    // 上の「1 入力 → 2 確認 → 3 完了」で、今いる段階に印を付ける
+    document.querySelectorAll('.iq-steps li').forEach(function (li) {
+      if (li.getAttribute('data-for') === name) li.setAttribute('aria-current', 'step')
+      else li.removeAttribute('aria-current')
+    })
     var f = focusId && $(focusId)
     if (f) f.focus()
     form.closest('.inquiry').scrollIntoView({ block: 'start' })
