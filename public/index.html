@@ -11,7 +11,7 @@
   <meta property="og:site_name" content="れおん ポートフォリオ">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="れおん｜業務システム開発ポートフォリオ">
-  <meta property="og:description" content="業務データ処理・在庫管理・顧客管理など 6 作品。設計書・自動テスト・セキュリティチェックまで公開しています。">
+  <meta property="og:description" content="業務データ処理・在庫管理・顧客管理・予約受付など 8 作品。設計書・自動テスト・セキュリティチェックまで公開しています。">
   <meta property="og:image" content="https://reon-portfolio.pages.dev/images/og.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
@@ -51,18 +51,18 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-text">
-          <p class="kicker"><span class="nb">CSV・在庫・顧客・帳簿の</span><span class="nb">業務システムを作る、</span><span class="nb">れおんです</span></p>
+          <p class="kicker"><span class="nb">CSV・在庫・顧客・予約・帳簿の</span><span class="nb">業務システムを作る、</span><span class="nb">れおんです</span></p>
           <h1><span class="nb">毎月の</span><span class="nb">手作業を、</span><br><span class="nb">設計書と</span><span class="nb">テストの</span><span class="nb">付いた</span><br><span class="nb">システムに</span><span class="nb">置きかえます。</span></h1>
           <p class="lead">
             小さなお店や少人数の会社で、CSV の集計・在庫の数え直し・顧客の管理を手作業でしている方へ。作ったシステムには、設計書・操作マニュアル・自動テスト・20 項目のセキュリティチェックの結果を付けてお渡しします。
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#works"><span class="nb">6 つの</span><span class="nb">作品を見る</span></a>
+            <a class="btn btn-primary" href="#works"><span class="nb">8 つの</span><span class="nb">作品を見る</span></a>
             <a class="btn btn-ghost" href="#contact"><span class="nb">相談の</span><span class="nb">しかたを見る</span></a>
           </div>
-          <ul class="stats" aria-label="6 作品の数字">
-            <li><span class="stat-label">作品</span><b>6<small>つ</small></b></li>
-            <li><span class="stat-label">自動テスト</span><b>460<small>件</small></b></li>
+          <ul class="stats" aria-label="8 作品の数字">
+            <li><span class="stat-label">作品</span><b>8<small>つ</small></b></li>
+            <li><span class="stat-label">自動テスト</span><b>553<small>件</small></b></li>
             <li><span class="stat-label">セキュリティチェック</span><b>20<small>項目</small></b></li>
           </ul>
         </div>
@@ -78,7 +78,7 @@
       <div class="wrap">
         <header class="section-head">
           <h2>作品</h2>
-          <p>前半の 3 つは、業務の流れを想定した架空のシナリオで、実際に動くところまで作っています。後半の 3 つは、身近な困りごとから作って実際に使っているアプリです（画面のデータはすべて架空です）。写真は押すと大きく表示されます。</p>
+          <p>前半の 5 つは、業務の流れを想定した架空のシナリオで、実際に動くところまで作っています。後半の 3 つは、身近な困りごとから作って実際に使っているアプリです（画面のデータはすべて架空です）。写真は押すと大きく表示されます。</p>
         </header>
 
         <!-- 01 -->
@@ -219,6 +219,97 @@
               <li><span>資料</span>要件定義書・基本設計書・DB 設計書・API 設計書（OpenAPI）・詳細設計書・テスト仕様書</li>
             </ul>
             <p class="code-link" data-repo="https://github.com/Root-gif4/portfolio03-crm"></p>
+          </div>
+        </article>
+
+        <!-- 07 -->
+        <article class="work reverse" id="work-07">
+          <div class="work-media">
+            <div class="gallery" data-gallery>
+              <button type="button" class="shot main" data-full="images/p07-calendar.webp" data-caption="お店のカレンダー：スタッフごとに横に並べた週の予約。予約をつかんで別の時間・日・担当へ動かすと、確認してから変更">
+                <img src="images/p07-calendar.webp" width="1360" height="860" alt="予約受付システムのお店用の週のカレンダー" loading="lazy">
+              </button>
+              <button type="button" class="shot" data-full="images/p07-booking.webp" data-caption="お客さんの Web 予約（スマホ）：メニュー → 担当 → 日時 の順に、今の段階だけを入力。空いている時間だけが出る">
+                <img src="images/p07-booking.webp" width="1320" height="880" alt="スマホの予約画面。メニュー、担当、日時を選ぶ段階" loading="lazy">
+              </button>
+              <button type="button" class="shot" data-full="images/p07-home.webp" data-caption="お店の紹介ページ：営業時間・場所・メニューと料金から、そのまま予約へ（写真は AI で作ったイメージ）">
+                <img src="images/p07-home.webp" width="1360" height="860" alt="見本の美容室の紹介ページ。写真は AI で作ったイメージ" loading="lazy">
+              </button>
+              <button type="button" class="shot" data-full="images/p07-today.webp" data-caption="今日の予約：件数と時間順の一覧。来店・無断キャンセルをその場で記録">
+                <img src="images/p07-today.webp" width="1360" height="860" alt="今日の予約の一覧" loading="lazy">
+              </button>
+            </div>
+          </div>
+          <div class="work-body">
+            <p class="work-no">Portfolio 07 ・ Webシステム</p>
+            <h3>予約受付システム</h3>
+            <p class="work-catch"><span class="nb">電話の予約を、</span><span class="nb">二重予約の起きない</span><span class="nb">Web 予約に</span></p>
+            <p>美容室・整体・教室など、予約を電話で受けている小さなお店を想定した予約システムです（見本は架空の美容室）。お客さんはスマホで空いている時間を見て予約し、届いたメールのリンクから自分で変更・取り消しができます。お店はカレンダーで予約を見て、電話の予約の登録や来店の記録をします。</p>
+            <dl class="solve">
+              <dt>こんなお困りごとに</dt>
+              <dd>営業中も電話の予約で手が止まる／紙の台帳で二重に予約を入れてしまった／前日の確認の連絡が負担</dd>
+            </dl>
+            <h4>工夫した点</h4>
+            <ul class="points">
+              <li><b>二重予約を 3 段で防ぐ</b>：空いていない時間は出さない、予約の直前に空きを計算し直す、それでも重なったらデータベースが止める。2 人が同時に同じ時間を取っても 1 件だけ入ることをテストで確認</li>
+              <li><b>お客さんのリンクを守る</b>：予約番号に秘密の文字列で作った署名を付け、番号だけ・書き換えたリンクでは開けません</li>
+              <li><b>前日のお知らせを自動で</b>：決めた時刻に、明日の予約へ 1 回だけメールを送ります。送れたかどうかは管理画面に出ます</li>
+              <li><b>予約した時の内容を残す</b>：あとでメニューや料金を変えても、過去の予約の内容は変わりません</li>
+            </ul>
+            <ul class="tags" aria-label="使った技術">
+              <li>React</li><li>TypeScript</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>SMTP（Mailpit）</li><li>pytest</li><li>Vitest</li>
+            </ul>
+            <ul class="facts">
+              <li><span>自動テスト</span>53 件（API 32・画面 21。同時予約・権限・メールを含む）</li>
+              <li><span>資料</span>要件定義書・基本設計書・DB 設計書（ER 図）・API 設計書（OpenAPI）・詳細設計書・テスト仕様書</li>
+            </ul>
+            <p class="code-link" data-repo="https://github.com/Root-gif4/portfolio07-reservation"></p>
+          </div>
+        </article>
+
+        <!-- 08 -->
+        <article class="work" id="work-08">
+          <div class="work-media">
+            <div class="gallery" data-gallery>
+              <button type="button" class="shot main" data-full="images/p08-today.webp" data-caption="今日の作業：発送待ち・配送中・請求待ち・入金待ちの件数と金額、止まっている注文と期限切れの請求書">
+                <img src="images/p08-today.webp" width="1360" height="860" alt="仕入れ・販売管理システムの今日の作業の画面" loading="lazy">
+              </button>
+              <button type="button" class="shot" data-full="images/p08-purchase.webp" data-caption="購入の連続入力：商品と値段を上で決め、下は注文番号とアカウントだけ。1 件でも誤りがあれば、どれも登録しない">
+                <img src="images/p08-purchase.webp" width="1360" height="860" alt="購入の連続入力の画面" loading="lazy">
+              </button>
+              <button type="button" class="shot" data-full="images/p08-invoice.webp" data-caption="請求書：着荷した注文を売り先ごとにまとめて発行。入金を記録して割り当てると、注文も「入金済み」に">
+                <img src="images/p08-invoice.webp" width="1360" height="860" alt="請求書の詳細の画面" loading="lazy">
+              </button>
+              <button type="button" class="shot" data-full="images/p08-profit.webp" data-caption="利益：売る額 − 支払った額 ＋ 獲得ポイント。月・アカウント・商品・売り先ごとに見られる">
+                <img src="images/p08-profit.webp" width="1360" height="860" alt="利益の画面。月ごとの棒グラフと内訳の表" loading="lazy">
+              </button>
+            </div>
+          </div>
+          <div class="work-body">
+            <p class="work-no">Portfolio 08 ・ Webシステム</p>
+            <h3>仕入れ・販売管理システム</h3>
+            <p class="work-catch"><span class="nb">購入から請求・入金・利益までを、</span><span class="nb">1 本の流れで</span></p>
+            <p>ネットのモールで商品を買い、買取店へまとめて売る小さな物販チームを想定した業務システムです（見本は架空のモールと買取店）。「どの注文が届いたか」「どれを請求したか」「どの入金がどの請求書の分か」「ポイントを入れていくら残ったか」を注文ごとの状態として持ち、止まっているものを毎朝の画面に出します。</p>
+            <dl class="solve">
+              <dt>こんなお困りごとに</dt>
+              <dd>表計算ソフトの注文表がどこまで進んだか分からない／入金と請求書の突き合わせに時間がかかる／ポイントを含めた本当の利益が見えない</dd>
+            </dl>
+            <h4>工夫した点</h4>
+            <ul class="points">
+              <li><b>注文の状態を 1 本の線にする</b>：発送待ち → 配送中 → 請求待ち → 請求済み → 入金済み。状態ごとにできる操作をサーバーで決め、データベースでも確かめます</li>
+              <li><b>お金の数字が食い違わない</b>：まとめて操作する注文や請求書をロックしてから確かめ、入金額や請求の残りを超えて割り当てられません</li>
+              <li><b>入力は速く、間違いは入れない</b>：連続入力は「全部入るか、何も入らないか」。だめな行を赤くして、理由を日本語で出します</li>
+              <li><b>消すより戻す</b>：請求書や割り当てを取り消すと注文の状態も戻り、だれがいつ何をしたかを記録に残します</li>
+            </ul>
+            <ul class="tags" aria-label="使った技術">
+              <li>React</li><li>TypeScript</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>pytest</li><li>Vitest</li>
+            </ul>
+            <ul class="facts">
+              <li><span>自動テスト</span>40 件（API 27・計算と画面 13。お金の計算・状態の決まり・消込を含む）</li>
+              <li><span>資料</span>要件定義書・基本設計書・DB 設計書（ER 図）・API 設計書（OpenAPI）・詳細設計書・テスト仕様書</li>
+              <li><span>ソース</span>実在の業務を参考にしているため、公開していません（画面・コード・データはすべて一から作った架空のものです）</li>
+            </ul>
+            <p class="code-link" data-repo=""></p>
           </div>
         </article>
 
@@ -402,7 +493,7 @@
       <div class="wrap">
         <header class="section-head">
           <h2>進め方</h2>
-          <p>6 つの作品も、すべてこの流れで作りました。</p>
+          <p>8 つの作品も、すべてこの流れで作りました。</p>
         </header>
         <ol class="steps">
           <li><b>ヒアリング</b><span>今の業務の流れと、困っていることをうかがいます。</span></li>
@@ -541,7 +632,7 @@
     <div class="wrap footer-grid">
       <div class="footer-brand">
         <p class="footer-name">れおん</p>
-        <p>CSV・在庫・顧客・帳簿の業務システムを作っています。</p>
+        <p>CSV・在庫・顧客・予約・帳簿の業務システムを作っています。</p>
       </div>
       <nav class="footer-links" aria-label="このページの中">
         <p class="footer-head">このページ</p>
