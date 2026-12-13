@@ -21,6 +21,30 @@
     if (Object.prototype.hasOwnProperty.call(OLD, location.hash)) { location.replace(OLD[location.hash]); return }
   }
 
+  // ---- ホームに入るときの動き：押す・キー・スクロールで、すぐにとばせる ----
+  var intro = document.getElementById('intro')
+  if (intro && root.classList.contains('intro')) {
+    var OPEN = 2100 // 幕が上がり始める時刻（style.css の --open と同じ）
+    var over = false
+    var events = ['click', 'keydown', 'wheel', 'touchmove']
+    var skip = function () {
+      document.getAnimations().forEach(function (a) { if (/^(intro|hero)-/.test(a.animationName) && a.currentTime < OPEN) a.currentTime = OPEN })
+      events.forEach(function (n) { removeEventListener(n, skip) })
+    }
+    events.forEach(function (n) { addEventListener(n, skip, { passive: true }) })
+    var end = function () {
+      if (over) return
+      over = true
+      events.forEach(function (n) { removeEventListener(n, skip) })
+      intro.remove()
+      root.classList.remove('intro')
+      dispatchEvent(new Event('pf-intro-end'))
+    }
+    // 幕が上がりきり、文字も出そろってから片付ける
+    intro.addEventListener('animationend', function (e) { if (e.animationName === 'intro-open') setTimeout(end, 900) })
+    setTimeout(end, 6000) // 万一、動きの終わりが届かなくても、かならず片付ける
+  } else if (intro) intro.remove()
+
   // ---- 画面に入ったら 1 回だけ動かす（今まで→これから・進め方の線・写真） ----
   var rise = document.querySelectorAll('[data-rise], [data-change], [data-draw]')
   if ('IntersectionObserver' in window) {

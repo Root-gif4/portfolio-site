@@ -177,6 +177,24 @@ def steps_html() -> str:
 
 # ------------------------------------------------------------ トップ
 
+# ホームに入るときの動き：ばらばらの書き方（左）が、そろった表（右）になる
+INTRO = [("2026年10月3日", "2026-10-03"), ("ＴＢ－０２０", "TB-020"), ("2,750円", "2,750"),
+         ("2026/10/3", "2026-10-03"), ("ＴＳ－００１", "TS-001"), ("７，４４０", "7,440"),
+         ("10月4日", "2026-10-04"), ("ＮＢ－５００", "NB-500"), ("２６４０円", "2,640"),
+         ("2026/10/05", "2026-10-05"), ("ＭＧ－０１０", "MG-010"), ("１，６５０", "1,650")]
+
+
+def intro_html() -> str:
+    cells = "".join(f"<li><s>{a}</s><b>{b}</b></li>" for a, b in INTRO)
+    return f"""    <div class="intro-screen" id="intro">
+      <div class="intro-in" aria-hidden="true">
+        <img src="/images/apple-touch-icon.png" width="180" height="180" alt="">
+        <ul>{cells}</ul>
+      </div>
+      <button type="button" id="introSkip">とばす</button>
+    </div>
+"""
+
 def home() -> None:
     rows, shots = [], []
     for i, w in enumerate(WORKS):
@@ -186,7 +204,7 @@ def home() -> None:
               <span class="wl-text"><b>{nb(w['worry'])}</b><span class="wl-work">{escape(w['title'])}</span></span>
             </a></li>""")
         shots.append(f"""            <img class="vt-{w['slug']}" src="/images/{s['src']}" width="{s['w']}" height="{s['h']}" alt="" loading="lazy"{'' if i == 0 else ' hidden'}>""")
-    body = f"""    <section class="hero">
+    body = f"""{intro_html()}    <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-text">
           <p class="kicker"><span class="nb">CSV・在庫・顧客・予約・帳簿の</span><span class="nb">業務システムを作る、</span><span class="nb">れおんです</span></p>
@@ -210,7 +228,7 @@ def home() -> None:
           <img src="/images/apple-touch-icon.png" width="180" height="180" alt="">
           <div>
             <h2>はじめまして、れおんです</h2>
-            <p>お店や会社の手作業を、動くシステムに置きかえています。毎日使う人が迷わないように、画面の言葉やボタンの置き場所まで考えて作ります。</p>
+            <p>「これ、毎回手でやるの？」と思う作業を見つけて、しくみに変えるのが好きです。</p>
           </div>
         </div>
         <ul class="guide">

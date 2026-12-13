@@ -73,7 +73,11 @@
 
     // 最初の画面では、見えてから少し待って 1 回だけ自分で動いて見せる（先に押した人の邪魔はしない）
     var touched = false
-    if (box.closest('.hero') && !calm.matches) setTimeout(function () { if (!touched && !document.hidden) go() }, 1400)
+    if (box.closest('.hero') && !calm.matches) {
+      var auto = function () { setTimeout(function () { if (!touched && !document.hidden) go() }, 1000) }
+      if (document.documentElement.classList.contains('intro')) addEventListener('pf-intro-end', auto, { once: true })
+      else auto()
+    }
   }
 
   // ---- 同時に予約しても 1 件だけ（予約受付システム） ----
