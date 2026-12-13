@@ -82,6 +82,7 @@ def page(path: str, title: str, desc: str, body: str, here: str = "", demos: boo
         <span>れおん<small>Portfolio</small></span>
       </a>
       <nav class="nav" aria-label="ページの案内">
+        <a href="/"{cur("home")}>ホーム</a>
         <a href="/works/"{cur("works")}>作品</a>
         <a href="/about/"{cur("about")}>できること・進め方</a>
         <a href="/contact/"{cur("contact")}>ご相談</a>
@@ -106,6 +107,7 @@ def page(path: str, title: str, desc: str, body: str, here: str = "", demos: boo
       <nav class="footer-links" aria-label="フッターの案内">
         <p class="footer-head">ページ</p>
         <ul>
+          <li><a href="/">ホーム</a></li>
           <li><a href="/works/">作品</a></li>
           <li><a href="/about/">できること・進め方</a></li>
         </ul>
@@ -202,6 +204,23 @@ def home() -> None:
       </div>
     </section>
 
+    <section class="hello" aria-label="はじめまして">
+      <div class="wrap hello-grid">
+        <div class="hello-me">
+          <img src="/images/apple-touch-icon.png" width="180" height="180" alt="">
+          <div>
+            <h2>はじめまして、れおんです</h2>
+            <p>お店や会社の手作業を、動くシステムに置きかえています。数字がずれないこと、間違えても戻せること、ほかの人に引き継げることを大事に作ります。</p>
+          </div>
+        </div>
+        <ul class="guide">
+          <li><a href="/works/"><div><b>作ったものを見る</b><span>{len(WORKS)} つの作品と、画面の写真</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></li>
+          <li><a href="/about/"><div><b>頼めることと、流れを知る</b><span>できること・進め方・お渡しするもの</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></li>
+          <li><a href="/contact/"><div><b>相談してみる</b><span>お問い合わせフォームと、クラウドワークス</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+
     <section class="section worries">
       <div class="wrap">
         <header class="section-head">
@@ -248,7 +267,7 @@ def home() -> None:
 {CTA}"""
     page("/", "れおん｜業務システム開発ポートフォリオ",
          f"CSV の自動処理・在庫・顧客・予約・帳簿など、手作業を置きかえる業務システムの作品 {len(WORKS)} つ。しくみを実際に触って試せます。設計書・自動テスト・セキュリティチェックつき。",
-         body, demos=True)
+         body, here="home", demos=True)
 
 
 # ------------------------------------------------------------ 作品の一覧
