@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>スライド見本帳</title>
+<link rel="canonical" href="https://reon-portfolio.pages.dev/tools/slide-mihoncho/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reon-portfolio.pages.dev/tools/slide-mihoncho/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="スライド見本帳｜れおん">
+<meta property="og:description" content="スライドの表紙と中面の作例を見比べて、AI への指示文や HTML をコピーできる見本帳です。">
+<meta property="og:image" content="https://reon-portfolio.pages.dev/images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="スライドの表紙と中面の作例を見比べて、AI への指示文や HTML をコピーできる見本帳です。">
+<link rel="icon" href="/images/favicon-48.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;600&family=Zen+Maru+Gothic:wght@500;700&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band top">
+  <div class="hd">
+    <div>
+      <h1>スライド見本帳</h1>
+      <p>表紙と中面の作例を見比べて、気に入った形を「AIへの指示文」や「HTML」でそのままコピーできます。</p>
+    </div>
+    <label class="srch" for="q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="例：比較、採用、手順" aria-label="キーワードで探す"></label>
+  </div>
+  <nav class="tabs" aria-label="見本の種類">
+    <a href="#covers" data-v="covers">表紙を選ぶ <span class="num" id="nC"></span></a>
+    <a href="#patterns" data-v="patterns">中面を選ぶ <span class="num" id="nP"></span></a>
+    <a href="#favorites" data-v="favorites">お気に入り <span class="num" id="nF"></span></a>
+  </nav>
+</header>
+<main class="band">
+  <div id="bar" class="bar"></div>
+  <p id="count" class="count" aria-live="polite"></p>
+  <div id="grid" class="grid"></div>
+</main>
+<footer class="band foot">
+  <div>
+    <span>作例の社名・人名・数字はすべて見本です。お気に入りはこのブラウザだけに保存されます。</span>
+    <span>着想：<a href="https://x.com/kawai_design/status/2128783874738241942">KAWAI さんのポスト</a></span>
+    <span><a href="/works/slide-mihoncho/">作った人：れおん（ポートフォリオを見る）</a></span>
+  </div>
+</footer>
+<dialog id="dlg" aria-labelledby="dlName"></dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

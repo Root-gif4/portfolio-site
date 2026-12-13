@@ -413,6 +413,7 @@ figure figcaption b { display: block; font-size: 17px; color: var(--text); }
 .vt-inventory { view-transition-name: w-inventory; } .vt-crm { view-transition-name: w-crm; }
 .vt-resale-ops { view-transition-name: w-resale-ops; } .vt-clinic-note { view-transition-name: w-clinic-note; }
 .vt-household-ledger { view-transition-name: w-household-ledger; } .vt-tax-note { view-transition-name: w-tax-note; }
+.vt-seiribako { view-transition-name: w-seiribako; } .vt-slide-mihoncho { view-transition-name: w-slide-mihoncho; }
 .site-header { view-transition-name: site-header; }
 @media (prefers-reduced-motion: no-preference) {
   /* ページの移動：押した作品の写真が、次のページの写真へつながる */

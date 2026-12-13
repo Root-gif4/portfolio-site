@@ -19,7 +19,7 @@ SITE = "https://reon-portfolio.pages.dev"
 CW = "https://crowdworks.jp/public/employees/4675967"
 WORKS = json.loads((SRC / "works.json").read_text(encoding="utf-8"))
 BY_NO = {w["no"]: w for w in WORKS}
-CATS = [("data", "CSV・在庫・注文"), ("customer", "お客さん・予約"), ("money", "お金・帳簿"), ("life", "実際に使っているもの")]
+CATS = [("data", "CSV・在庫・注文"), ("customer", "お客さん・予約"), ("money", "お金・帳簿"), ("life", "実際に使っているもの"), ("tool", "その場で使えるツール")]
 
 EXT = '<svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>'
 
@@ -133,7 +133,7 @@ def page(path: str, title: str, desc: str, body: str, here: str = "", demos: boo
 </html>
 """
     # 数字と単位（2 件・8 つ など）が、行の変わり目で離れないようにする
-    html = re.sub(r"(?<=\d) (?=[件つ人段時回行か項個日分歳枚種])", "&nbsp;", html)
+    html = re.sub(r"(?<=\d) (?=[件つ点人段時回行か項個日分歳枚種])", "&nbsp;", html)
     f = OUT / path.strip("/") / "index.html" if not path.endswith(".html") else OUT / path.strip("/")
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text("\n".join(x.rstrip() for x in html.split("\n")), encoding="utf-8", newline="\n")
@@ -211,7 +211,7 @@ def home() -> None:
           <h1><span class="nb">毎月の</span><span class="nb">手作業を、</span><br><span class="nb">設計書と</span><span class="nb">テストの</span><span class="nb">付いた</span><br><span class="nb">システムに</span><span class="nb">置きかえます。</span></h1>
           <p class="lead">小さなお店や少人数の会社で、手作業の集計や管理に追われている方へ。どう変わるのか、この場で試せます。ボタンを押してみてください。</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="/works/">{len(WORKS)} つの作品を見る</a>
+            <a class="btn btn-primary" href="/works/">{len(WORKS)} の作品を見る</a>
             <a class="btn btn-ghost" href="/contact/"><span class="nb">相談の</span><span class="nb">しかたを見る</span></a>
           </div>
         </div>
@@ -232,7 +232,7 @@ def home() -> None:
           </div>
         </div>
         <ul class="guide">
-          <li><a href="/works/"><div><b>作ったものを見る</b><span>{len(WORKS)} つの作品と、画面の写真</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></li>
+          <li><a href="/works/"><div><b>作ったものを見る</b><span>{len(WORKS)} の作品と、画面の写真</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></li>
           <li><a href="/about/"><div><b>頼めることと、流れを知る</b><span>できること・進め方・お渡しするもの</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></li>
           <li><a href="/contact/"><div><b>相談してみる</b><span>お問い合わせフォームと、クラウドワークス</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></li>
         </ul>
@@ -243,7 +243,7 @@ def home() -> None:
       <div class="wrap">
         <header class="section-head">
           <h2><span class="nb">困りごとから、</span><span class="nb">作品を探す</span></h2>
-          <p>{len(WORKS)} つとも、実際に動くところまで作っています。近いものを押すと、どう変わるかと、画面を見られます。</p>
+          <p>どれも、実際に動くところまで作っています。近いものを押すと、どう変わるかと、画面を見られます。</p>
         </header>
         <div class="wl-grid">
           <ol class="wl" data-worries>
@@ -262,6 +262,7 @@ def home() -> None:
           <h2><span class="nb">写真だけでなく、</span><span class="nb">しくみを動かせます</span></h2>
           <p>予約システムでいちばん困るのは、同じ時間に 2 件入ってしまうこと。2 人が同時にボタンを押したらどうなるか、試してみてください。</p>
           <p class="touch-links">ほかにも：<a href="/works/inventory/#try">在庫の計算</a><a href="/works/tax-note/#try">質問に答えるだけの仕訳</a><a href="/works/resale-ops/#try">注文の流れ</a><a href="/works/crm/#try">権限の違い</a></p>
+          <p class="touch-links">そのまま使えるツール：<a href="/works/seiribako/">あたまの整理ばこ</a><a href="/works/slide-mihoncho/">スライド見本帳</a></p>
         </div>
 {part("demos/booking.html")}
       </div>
@@ -271,9 +272,9 @@ def home() -> None:
       <div class="wrap process-grid">
         <div>
           <h2><span class="nb">うかがう所から、</span><span class="nb">使い始めるまで</span></h2>
-          <p class="section-text">作品も、すべてこの順で作りました。</p>
+          <p class="section-text">業務システムの作品は、すべてこの順で作りました。</p>
           <ul class="stats" aria-label="作品の数字">
-            <li><span class="stat-label">作品</span><b>{len(WORKS)}<small>つ</small></b></li>
+            <li><span class="stat-label">作品</span><b>{len(WORKS)}<small>点</small></b></li>
             <li><span class="stat-label">自動テスト</span><b>{tests_total()}<small>件</small></b></li>
             <li><span class="stat-label">セキュリティチェック</span><b>20<small>項目</small></b></li>
           </ul>
@@ -284,7 +285,7 @@ def home() -> None:
     </section>
 {CTA}"""
     page("/", "れおん｜業務システム開発ポートフォリオ",
-         f"CSV の自動処理・在庫・顧客・予約・帳簿など、手作業を置きかえる業務システムの作品 {len(WORKS)} つ。しくみを実際に触って試せます。設計書・自動テスト・セキュリティチェックつき。",
+         f"CSV の自動処理・在庫・顧客・予約・帳簿など、手作業を置きかえる業務システムとツールの作品 {len(WORKS)} 点。しくみを実際に触って試せます。設計書・自動テスト・セキュリティチェックつき。",
          body, here="home", demos=True)
 
 
@@ -294,7 +295,7 @@ def works() -> None:
     items = []
     for w in WORKS:
         s = w["shots"][0]
-        badge = '<span class="can-try">触れる見本つき</span>' if w["demo"] or w["live"] else ""
+        badge = '<span class="can-try">そのまま使える</span>' if w["use"] else '<span class="can-try">触れる見本つき</span>' if w["demo"] or w["live"] else ""
         items.append(f"""          <li data-cats="{' '.join(w['cats'])}"><a href="/works/{w['slug']}/">
             <span class="wi-img"><img class="vt-{w['slug']}" src="/images/{s['src']}" width="{s['w']}" height="{s['h']}" alt="" loading="lazy"></span>
             <span class="wi-worry">{nb(w['worry'])}</span>
@@ -307,7 +308,7 @@ def works() -> None:
       <div class="wrap">
         <header class="section-head">
           <h1>作品</h1>
-          <p>業務を想定して作ったシステムが 5 つ、実際に使っているアプリが 3 つあります。画面のデータは、すべて架空です。</p>
+          <p>業務を想定して作ったシステムが 5 つ、実際に使っているアプリが 3 つ、だれでもその場で使えるツールが 2 つあります。画面のデータは、すべて架空です。</p>
         </header>
         <div class="chips" role="group" aria-label="作品を絞り込む" data-filter>{chips}</div>
         <p class="chip-count" role="status" data-count></p>
@@ -317,7 +318,7 @@ def works() -> None:
       </div>
     </section>
 {CTA}"""
-    page("/works/", "作品", "在庫管理・顧客管理・予約受付・仕入れ販売・CSV 処理・家計簿・確定申告など、動くところまで作った作品の一覧です。", body, here="works")
+    page("/works/", "作品", "在庫管理・顧客管理・予約受付・仕入れ販売・CSV 処理・家計簿・確定申告・考えごとの整理など、動くところまで作った作品の一覧です。", body, here="works")
 
 
 # ------------------------------------------------------------ 作品ごとのページ
@@ -345,6 +346,8 @@ def detail(i: int) -> None:
         head, _, text = s["caption"].partition("：")
         figs.append(f'          <figure class="screen" data-rise>{shot(s)}<figcaption><b>{escape(head)}</b>{escape(text)}</figcaption></figure>')
     links = ""
+    if w["use"]:
+        links += f'<a class="btn btn-primary" href="{w["use"]}">このツールを使ってみる</a>'
     if w["live"]:
         links += f'<a class="btn btn-primary" href="{escape(w["live"])}" target="_blank" rel="noopener noreferrer"><span class="nb">見本データで</span><span class="nb">アプリを試す</span>{EXT}</a>'
     if w["demo"]:
@@ -469,7 +472,7 @@ def about() -> None:
       <div class="wrap point-grid">
         <div>
           <h2>進め方</h2>
-          <p class="section-text">作品も、すべてこの順で作りました。</p>
+          <p class="section-text">業務システムの作品は、すべてこの順で作りました。</p>
           <p class="note">開発には AI（Claude Code）も活用し、設計・テスト・資料づくりを早く・丁寧に進めています。</p>
         </div>
         {steps_html()}
@@ -535,8 +538,9 @@ def not_found() -> None:
 
 def extras() -> None:
     paths = ["/", "/works/", *[f"/works/{w['slug']}/" for w in WORKS], "/about/", "/contact/", "/privacy/"]
+    tools = [w["use"] for w in WORKS if w["use"]]  # public/tools/ のツール（組み立てず、そのまま置いてある）
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>{SITE}{p}</loc></url>\n" for p in paths) + "</urlset>\n", encoding="utf-8", newline="\n")
+        + "".join(f"  <url><loc>{SITE}{p}</loc></url>\n" for p in paths + tools) + "</urlset>\n", encoding="utf-8", newline="\n")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8", newline="\n")
     old = OUT / "privacy.html"
     if old.exists():

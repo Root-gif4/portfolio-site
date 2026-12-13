@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>あたまの整理ばこ</title>
+<link rel="canonical" href="https://reon-portfolio.pages.dev/tools/seiribako/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reon-portfolio.pages.dev/tools/seiribako/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="あたまの整理ばこ｜れおん">
+<meta property="og:description" content="あたまの中を書き出して、ひとつずつ分けて、見わたす。無料で使える整理ツールです。">
+<meta property="og:image" content="https://reon-portfolio.pages.dev/images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="あたまの中を書き出して、ひとつずつ分けて、見わたす。考えるのが苦手でも使える、整理のための無料ツール。入力した内容はこの端末の中だけに保存されます。">
+<meta name="theme-color" content="#567563">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="整理ばこ">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="titles">
+      <h1>あたまの整理ばこ</h1>
+      <button id="noteBtn" class="notebtn" type="button" aria-haspopup="dialog"><span id="noteTitle">ノート</span> <span aria-hidden="true">▾</span></button>
+    </div>
+    <div class="tools">
+      <button id="helpBtn" type="button">使い方</button>
+      <button id="moreBtn" type="button" aria-haspopup="dialog">その他</button>
+    </div>
+    <nav class="steps" aria-label="すすめ方">
+      <button type="button" data-step="1"><b>1</b><span>ぜんぶ出す</span></button>
+      <button type="button" data-step="2"><b>2</b><span>ひとつずつ分ける</span></button>
+      <button type="button" data-step="3"><b>3</b><span>見わたす</span></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="panel" id="p1">
+  <h2>まずは、あたまの中にあるものを外に出しましょう</h2>
+  <p class="sub">きれいな文でなくて大丈夫。単語ひとつでもOK。思いつかなくなるまで、どんどん足してください。</p>
+  <div class="ask">
+    <label for="newText" id="askLabel">いま、あたまに浮かんでいることは？</label>
+    <form class="row" id="addForm">
+      <input id="newText" maxlength="120" autocomplete="off" placeholder="例：請求書を出す">
+      <button class="pri" type="submit">出す</button>
+    </form>
+    <div class="chips" id="chips" aria-label="思い出すきっかけ"></div>
+  </div>
+  <div class="pile" id="pile" aria-live="polite"></div>
+  <div class="foot">
+    <span class="count" id="count1"></span>
+    <button class="pri" type="button" id="toStep2">出しきったら、分けにすすむ →</button>
+  </div>
+</section>
+
+<section class="panel" id="p2" hidden>
+  <h2>ひとつずつ、どこに置くか決めましょう</h2>
+  <p class="sub">迷ったら直感でOK。あとから入れ替えられます。決められないものは「とばす」で大丈夫です。</p>
+  <div class="sorter" id="sorter"></div>
+</section>
+
+<section class="panel" id="p3" hidden>
+  <div class="p3head">
+    <div>
+      <h2>全体を見わたしてみましょう</h2>
+      <p class="sub" id="p3sub"></p>
+    </div>
+    <div class="seg" role="group" aria-label="見え方">
+      <button type="button" data-view="board">ボード</button>
+      <button type="button" data-view="map">マップ</button>
+    </div>
+  </div>
+  <div class="focus" id="focus"></div>
+  <div class="summary" id="summary"></div>
+  <p class="prev" id="prev"></p>
+  <div class="board" id="board"></div>
+  <div class="mapwrap" id="mapwrap" hidden>
+    <div class="map" id="map"></div>
+    <div class="loose" id="loose"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>入力した内容はこの端末のブラウザの中だけに保存され、どこにも送られません。このツールは医療や診断の代わりではありません。<br><a href="/works/seiribako/">作った人：れおん（ポートフォリオを見る）</a></p>
+    <button type="button" id="aboutBtn">このツールについて</button>
+  </div>
+</footer>
+
+<div class="back" id="back" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"></div></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
