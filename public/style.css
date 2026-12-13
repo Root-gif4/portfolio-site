@@ -25,19 +25,19 @@
   --font: "Latin", "BIZ UDGothic", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
 }
 [data-theme="dark"] {
-  --bg: #161c19;
-  --bg-alt: #1c2420;
-  --surface: #212a25;
-  --text: #e8eee9;
-  --text-2: #bdc9c0;
-  --text-3: #97a69c;
-  --line: #35423b;
+  --bg: #0a0a0a;        /* 黒の地（初めて開いたときの画面） */
+  --bg-alt: #131514;
+  --surface: #191c1a;
+  --text: #f0f2f0;
+  --text-2: #c0c7c2;
+  --text-3: #98a29b;
+  --line: #303632;
   --accent: #9cc7a6;
-  --accent-ink: #132019;
+  --accent-ink: #101a14;
   --mark: #2b4836;
-  --band: #24352b;
+  --band: #18251d;
   --error: #f49aa9;
-  --shadow: 0 1px 2px rgb(0 0 0 / .3), 0 8px 24px rgb(0 0 0 / .3);
+  --shadow: 0 1px 2px rgb(0 0 0 / .4), 0 8px 24px rgb(0 0 0 / .4);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
