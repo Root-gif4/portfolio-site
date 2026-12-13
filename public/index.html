@@ -4,40 +4,39 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>れおん｜業務システム開発ポートフォリオ</title>
-  <meta name="description" content="CSV の自動処理・在庫管理・顧客管理など、業務を楽にするシステムを要件定義からテスト・資料まで一貫して作ります。れおんのポートフォリオです。">
+  <meta name="description" content="CSV の自動処理・在庫・顧客・予約・帳簿など、手作業を置きかえる業務システムの作品 8&nbsp;つ。しくみを実際に触って試せます。設計書・自動テスト・セキュリティチェックつき。">
   <link rel="canonical" href="https://reon-portfolio.pages.dev/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://reon-portfolio.pages.dev/">
   <meta property="og:site_name" content="れおん ポートフォリオ">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="れおん｜業務システム開発ポートフォリオ">
-  <meta property="og:description" content="業務データ処理・在庫管理・顧客管理・予約受付など 8 作品。設計書・自動テスト・セキュリティチェックまで公開しています。">
+  <meta property="og:description" content="CSV の自動処理・在庫・顧客・予約・帳簿など、手作業を置きかえる業務システムの作品 8&nbsp;つ。しくみを実際に触って試せます。設計書・自動テスト・セキュリティチェックつき。">
   <meta property="og:image" content="https://reon-portfolio.pages.dev/images/og.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="れおん 業務システム開発ポートフォリオ。顧客・案件管理システムのダッシュボード画面">
+  <meta property="og:image:alt" content="れおん 業務システム開発ポートフォリオ">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="images/favicon-48.png" type="image/png" sizes="48x48">
-  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css">
-  <script src="theme.js"></script>
+  <link rel="icon" href="/images/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/theme.js"></script>
 </head>
 <body>
-  <a class="skip" href="#works">作品へ移動</a>
+  <a class="skip" href="#main">本文へ移動</a>
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="ページの先頭へ">
-        <img class="brand-mark" src="images/brand.webp" width="34" height="34" alt="">
+      <a class="brand" href="/" aria-label="れおん トップページへ">
+        <img class="brand-mark" src="/images/brand.webp" width="36" height="36" alt="">
         <span>れおん<small>Portfolio</small></span>
       </a>
-      <nav class="nav" aria-label="ページ内">
-        <a href="#works">作品</a>
-        <a href="#skills">できること</a>
-        <a href="#process">進め方</a>
-        <a href="#contact">ご相談</a>
+      <nav class="nav" aria-label="ページの案内">
+        <a href="/works/">作品</a>
+        <a href="/about/">できること・進め方</a>
+        <a href="/contact/">ご相談</a>
       </nav>
       <button class="theme-toggle" type="button" id="themeToggle" aria-label="ライトモード・ダークモードを切り替える">
         <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -46,627 +45,191 @@
     </div>
   </header>
 
-  <main id="top">
-    <!-- ===== はじめに ===== -->
+  <main id="main">
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-text">
           <p class="kicker"><span class="nb">CSV・在庫・顧客・予約・帳簿の</span><span class="nb">業務システムを作る、</span><span class="nb">れおんです</span></p>
           <h1><span class="nb">毎月の</span><span class="nb">手作業を、</span><br><span class="nb">設計書と</span><span class="nb">テストの</span><span class="nb">付いた</span><br><span class="nb">システムに</span><span class="nb">置きかえます。</span></h1>
-          <p class="lead">
-            小さなお店や少人数の会社で、CSV の集計・在庫の数え直し・顧客の管理を手作業でしている方へ。作ったシステムには、設計書・操作マニュアル・自動テスト・20 項目のセキュリティチェックの結果を付けてお渡しします。
-          </p>
+          <p class="lead">小さなお店や少人数の会社で、手作業の集計や管理に追われている方へ。どう変わるのか、この場で試せます。ボタンを押してみてください。</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#works"><span class="nb">8 つの</span><span class="nb">作品を見る</span></a>
-            <a class="btn btn-ghost" href="#contact"><span class="nb">相談の</span><span class="nb">しかたを見る</span></a>
+            <a class="btn btn-primary" href="/works/">8&nbsp;つの作品を見る</a>
+            <a class="btn btn-ghost" href="/contact/"><span class="nb">相談の</span><span class="nb">しかたを見る</span></a>
           </div>
-          <ul class="stats" aria-label="8 作品の数字">
+        </div>
+        <div class="hero-demo">
+<div class="demo demo-csv" data-demo="csv">
+  <div class="demo-bar">
+    <p class="demo-file">受注.csv<span>5&nbsp;行</span></p>
+    <button type="button" class="btn btn-primary" data-run>この CSV を整える</button>
+  </div>
+  <div class="demo-scroll">
+    <table>
+      <thead><tr><th scope="col">行</th><th scope="col">注文日</th><th scope="col">商品</th><th scope="col">金額</th><th scope="col">結果</th></tr></thead>
+      <tbody>
+        <tr data-ok><td>2</td><td data-fix="2026-10-03">2026年10月3日</td><td data-fix="TB-020">ＴＢ－０２０</td><td data-fix="2750">2,750円</td><td class="st" data-status="直した"></td></tr>
+        <tr data-ok><td>3</td><td data-fix="2026-10-03">2026/10/3</td><td>TS-001</td><td data-fix="7440">７，４４０</td><td class="st" data-status="直した"></td></tr>
+        <tr data-ok><td>4</td><td data-fix="2026-10-04">2026/10/4</td><td>NB-500</td><td>2640</td><td class="st" data-status="直した"></td></tr>
+        <tr data-dup><td>5</td><td data-fix="2026-10-04">2026/10/4</td><td>NB-500</td><td>2640</td><td class="st" data-status="重複"></td></tr>
+        <tr data-ng><td>6</td><td data-fix="2026-10-05">2026/10/05</td><td>MG-010</td><td class="empty">（空）</td><td class="st" data-status="金額なし"></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="csv-result">
+    <div class="csv-bars" aria-hidden="true">
+      <p><span>TS-001</span><i data-w="1"></i><b data-n="7440">0</b></p>
+      <p><span>TB-020</span><i data-w="0.37"></i><b data-n="2750">0</b></p>
+      <p><span>NB-500</span><i data-w="0.355"></i><b data-n="2640">0</b></p>
+    </div>
+    <p class="demo-say" role="status"><img src="/images/brand.webp" width="48" height="48" alt=""><span data-say>書き方がばらばらで、このままでは集計できません。</span></p>
+  </div>
+</div>
+
+          <p class="demo-note">作品「業務データ処理ツール」のしくみを小さくした見本です。データは架空です。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section worries">
+      <div class="wrap">
+        <header class="section-head">
+          <h2><span class="nb">困りごとから、</span><span class="nb">作品を探す</span></h2>
+          <p>8&nbsp;つとも、実際に動くところまで作っています。近いものを押すと、どう変わるかと、画面を見られます。</p>
+        </header>
+        <div class="wl-grid">
+          <ol class="wl" data-worries>
+            <li><a href="/works/reservation/" data-i="0">
+              <img class="wl-thumb" src="/images/p07-calendar.webp" width="1360" height="860" alt="" loading="lazy">
+              <span class="wl-text"><b><span class="nb">営業中も、</span><span class="nb">電話の予約で</span><span class="nb">手が止まる</span></b><span class="wl-work">予約受付システム</span></span>
+            </a></li>
+            <li><a href="/works/csv-tool/" data-i="1">
+              <img class="wl-thumb" src="/images/p01-dashboard-dark.webp" width="1320" height="820" alt="" loading="lazy">
+              <span class="wl-text"><b><span class="nb">毎月の CSV を、</span><span class="nb">Excel で</span><span class="nb">手直ししている</span></b><span class="wl-work">業務データ処理ツール</span></span>
+            </a></li>
+            <li><a href="/works/inventory/" data-i="2">
+              <img class="wl-thumb" src="/images/p02-dashboard.webp" width="1360" height="860" alt="" loading="lazy">
+              <span class="wl-text"><b><span class="nb">Excel の在庫数が、</span><span class="nb">いつの間にかずれる</span></b><span class="wl-work">在庫管理システム</span></span>
+            </a></li>
+            <li><a href="/works/crm/" data-i="3">
+              <img class="wl-thumb" src="/images/p03-board-dark.webp" width="1360" height="860" alt="" loading="lazy">
+              <span class="wl-text"><b><span class="nb">だれが何を</span><span class="nb">進めているか、</span><span class="nb">見えない</span></b><span class="wl-work">顧客・案件管理システム（CRM）</span></span>
+            </a></li>
+            <li><a href="/works/resale-ops/" data-i="4">
+              <img class="wl-thumb" src="/images/p08-today.webp" width="1360" height="860" alt="" loading="lazy">
+              <span class="wl-text"><b><span class="nb">入金と請求書の</span><span class="nb">突き合わせに</span><span class="nb">時間がかかる</span></b><span class="wl-work">仕入れ・販売管理システム</span></span>
+            </a></li>
+            <li><a href="/works/clinic-note/" data-i="5">
+              <img class="wl-thumb" src="/images/p04-home.webp" width="1320" height="880" alt="" loading="lazy">
+              <span class="wl-text"><b><span class="nb">診察で、</span><span class="nb">聞きたいことを忘れる</span></b><span class="wl-work">通院ノート</span></span>
+            </a></li>
+            <li><a href="/works/household-ledger/" data-i="6">
+              <img class="wl-thumb" src="/images/p05-home.webp" width="1320" height="880" alt="" loading="lazy">
+              <span class="wl-text"><b><span class="nb">今月あと</span><span class="nb">いくら使えるか、</span><span class="nb">分からない</span></b><span class="wl-work">ふたり家計簿</span></span>
+            </a></li>
+            <li><a href="/works/tax-note/" data-i="7">
+              <img class="wl-thumb" src="/images/p06-home.webp" width="1360" height="860" alt="" loading="lazy">
+              <span class="wl-text"><b><span class="nb">請求書と帳簿を、</span><span class="nb">別々に</span><span class="nb">入れている</span></b><span class="wl-work">確定申告ノート</span></span>
+            </a></li>
+          </ol>
+          <div class="wl-stage" aria-hidden="true">
+            <img class="vt-reservation" src="/images/p07-calendar.webp" width="1360" height="860" alt="" loading="lazy">
+            <img class="vt-csv-tool" src="/images/p01-dashboard-dark.webp" width="1320" height="820" alt="" loading="lazy" hidden>
+            <img class="vt-inventory" src="/images/p02-dashboard.webp" width="1360" height="860" alt="" loading="lazy" hidden>
+            <img class="vt-crm" src="/images/p03-board-dark.webp" width="1360" height="860" alt="" loading="lazy" hidden>
+            <img class="vt-resale-ops" src="/images/p08-today.webp" width="1360" height="860" alt="" loading="lazy" hidden>
+            <img class="vt-clinic-note" src="/images/p04-home.webp" width="1320" height="880" alt="" loading="lazy" hidden>
+            <img class="vt-household-ledger" src="/images/p05-home.webp" width="1320" height="880" alt="" loading="lazy" hidden>
+            <img class="vt-tax-note" src="/images/p06-home.webp" width="1360" height="860" alt="" loading="lazy" hidden>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="wrap touch-grid">
+        <div>
+          <h2><span class="nb">写真だけでなく、</span><span class="nb">しくみを動かせます</span></h2>
+          <p>予約システムでいちばん困るのは、同じ時間に 2&nbsp;件入ってしまうこと。2&nbsp;人が同時にボタンを押したらどうなるか、試してみてください。</p>
+          <p class="touch-links">ほかにも：<a href="/works/inventory/#try">在庫の計算</a><a href="/works/tax-note/#try">質問に答えるだけの仕訳</a><a href="/works/resale-ops/#try">注文の流れ</a><a href="/works/crm/#try">権限の違い</a></p>
+        </div>
+<div class="demo demo-booking" data-demo="booking">
+  <fieldset class="bk-slots">
+    <legend>カット（1&nbsp;時間）・担当 山本 さくら</legend>
+    <label><input type="radio" name="bk" value="10:00"><span>10:00</span></label>
+    <label><input type="radio" name="bk" value="11:00"><span>11:00</span></label>
+    <label><input type="radio" name="bk" value="14:00" checked><span>14:00</span></label>
+    <label><input type="radio" name="bk" value="15:00"><span>15:00</span></label>
+  </fieldset>
+  <div class="demo-actions">
+    <button type="button" class="btn btn-primary" data-run><span class="nb">ふたり同時に</span><span class="nb">予約してみる</span></button>
+    <button type="button" class="btn btn-ghost" data-reset>予約を空にする</button>
+  </div>
+  <div class="bk-lanes">
+    <div class="bk-lane" data-lane="0"><b>見本さん</b><ol><li>空きを見る</li><li>予約の直前に計算し直す</li><li data-result>結果</li></ol></div>
+    <div class="bk-lane" data-lane="1"><b>例題さん</b><ol><li>空きを見る</li><li>予約の直前に計算し直す</li><li data-result>結果</li></ol></div>
+  </div>
+  <p class="demo-say" role="status"><img src="/images/brand.webp" width="48" height="48" alt=""><span data-say>時間を選んで、ボタンを押してください。入る予約は、かならず 1&nbsp;件だけです。</span></p>
+</div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap process-grid">
+        <div>
+          <h2><span class="nb">うかがう所から、</span><span class="nb">使い始めるまで</span></h2>
+          <p class="section-text">作品も、すべてこの順で作りました。</p>
+          <ul class="stats" aria-label="作品の数字">
             <li><span class="stat-label">作品</span><b>8<small>つ</small></b></li>
             <li><span class="stat-label">自動テスト</span><b>553<small>件</small></b></li>
             <li><span class="stat-label">セキュリティチェック</span><b>20<small>項目</small></b></li>
           </ul>
+          <p><a class="more" href="/about/">できることと、お渡しするものを見る</a></p>
         </div>
-        <figure class="hero-shot">
-          <img src="images/p03-dashboard-light.webp" width="1360" height="860" alt="顧客・案件管理システムのダッシュボード。顧客数・進行中の案件・見込み金額・期限切れのタスクのカードと、自分のタスク・締める予定の案件の一覧">
-          <img class="hero-shot-sub" src="images/p01-dashboard-dark.webp" width="1320" height="820" alt="業務データ処理ツールのダッシュボード（ダークモード）" loading="lazy">
-        </figure>
+        <ol class="steps" data-draw><li><b>ヒアリング</b><span>今の業務の流れと、困っていることをうかがいます。</span></li><li><b>要件定義・設計</b><span>作るものと画面・データの形を資料にして、確認していただきます。</span></li><li><b>開発・自動テスト</b><span>決まりごとはテストで確かめながら作ります。</span></li><li><b>セキュリティチェック</b><span>20&nbsp;項目を確認し、結果を表でお渡しします。</span></li><li><b>納品・使い方の説明</b><span>操作マニュアルつきでお渡しし、使い始めまでお手伝いします。</span></li></ol>
       </div>
     </section>
 
-    <!-- ===== 作品 ===== -->
-    <section id="works" class="section">
-      <div class="wrap">
-        <header class="section-head">
-          <h2>作品</h2>
-          <p>前半の 5 つは、業務の流れを想定した架空のシナリオで、実際に動くところまで作っています。後半の 3 つは、身近な困りごとから作って実際に使っているアプリです（画面のデータはすべて架空です）。写真は押すと大きく表示されます。</p>
-        </header>
-
-        <!-- 01 -->
-        <article class="work" id="work-01">
-          <div class="work-media">
-            <div class="gallery" data-gallery>
-              <button type="button" class="shot main" data-full="images/p01-dashboard-dark.webp" data-caption="ダッシュボード：処理結果の件数と、いちばん多い・少ない商品、グラフ">
-                <img src="images/p01-dashboard-dark.webp" width="1320" height="820" alt="業務データ処理ツールのダッシュボード" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p01-reconcile-dark.webp" data-caption="照合：受注 CSV と入金 CSV を注文番号で突き合わせ、不一致・片方だけを色分け">
-                <img src="images/p01-reconcile-dark.webp" width="1320" height="820" alt="照合結果の一覧" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p01-issues-dark.webp" data-caption="エラー一覧：元の CSV の行番号つきで、どこを直せばよいかが分かる">
-                <img src="images/p01-issues-dark.webp" width="1320" height="820" alt="エラー一覧" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p01-dashboard-light.webp" data-caption="ライトモード：左下のボタンで切り替え、次に開いたときも残る">
-                <img src="images/p01-dashboard-light.webp" width="1320" height="820" alt="ライトモードのダッシュボード" loading="lazy">
-              </button>
-            </div>
-          </div>
-          <div class="work-body">
-            <p class="work-no">Portfolio 01 ・ デスクトップアプリ</p>
-            <h3>業務データ処理ツール</h3>
-            <p class="work-catch"><span class="nb">受注と入金の CSV を、</span><span class="nb">整形・照合・集計まで自動で</span></p>
-            <p>
-              ネットショップの受注 CSV と決済サービスの入金 CSV を例に、表記ゆれを直し、誤りや重複を行番号つきで一覧にし、2 つの CSV を突き合わせて「未入金」「金額違い」「注文のない入金」を見つけ、月別・商品別に集計します。
-            </p>
-            <dl class="solve">
-              <dt>こんなお困りごとに</dt>
-              <dd>毎月の CSV を Excel で手作業で直している／入金の消し込みに時間がかかる／データの間違いに後から気づく</dd>
-            </dl>
-            <h4>工夫した点</h4>
-            <ul class="points">
-              <li><b>設定ファイルで業務を切り替え</b>：列やチェックの決まりを JSON に書くので、ほかの CSV にもそのまま使えます</li>
-              <li><b>元の CSV の行番号で報告</b>：空行や改行が入っていても、元のファイルで探せる番号を出します</li>
-              <li><b>勝手に消さない</b>：直せない値は残してエラーにし、直した内容は記録に残します</li>
-              <li><b>Excel で開いても安全</b>：文字化けしない形式で出力し、数式が勝手に動かない対策も入れました</li>
-            </ul>
-            <ul class="tags" aria-label="使った技術">
-              <li>Python</li><li>Tkinter</li><li>pandas</li><li>JSON</li><li>pytest</li>
-            </ul>
-            <ul class="facts">
-              <li><span>自動テスト</span>112 件</li>
-              <li><span>資料</span>要件定義書・基本設計書・詳細設計書・テスト仕様書・操作マニュアル</li>
-            </ul>
-            <p class="code-link" data-repo="https://github.com/Root-gif4/portfolio01-dataprep"></p>
-          </div>
-        </article>
-
-        <!-- 02 -->
-        <article class="work reverse" id="work-02">
-          <div class="work-media">
-            <div class="gallery" data-gallery>
-              <button type="button" class="shot main" data-full="images/p02-dashboard.webp" data-caption="ダッシュボード：在庫金額・在庫切れ・要発注と、対応が必要な商品の一覧">
-                <img src="images/p02-dashboard.webp" width="1360" height="860" alt="在庫管理システムのダッシュボード" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p02-stock.webp" data-caption="在庫一覧：在庫数は取引の記録から自動で計算">
-                <img src="images/p02-stock.webp" width="1360" height="860" alt="在庫一覧" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p02-monthly.webp" data-caption="月別集計：入庫・出庫の数と金額をグラフと表で">
-                <img src="images/p02-monthly.webp" width="1360" height="860" alt="月別集計" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p02-integrity.webp" data-caption="整合性チェック：記録におかしなところがないかを 8 つの観点で確認">
-                <img src="images/p02-integrity.webp" width="1360" height="860" alt="整合性チェックの結果" loading="lazy">
-              </button>
-            </div>
-          </div>
-          <div class="work-body">
-            <p class="work-no">Portfolio 02 ・ Webアプリ</p>
-            <h3>在庫管理システム</h3>
-            <p class="work-catch"><span class="nb">入出庫を記録するだけで、</span><span class="nb">在庫の数が自動でそろう</span></p>
-            <p>
-              小さなお店や社内の備品管理を想定した在庫管理です。入庫・出庫を記録すると在庫数と在庫金額が自動で計算され、在庫切れや発注が必要な商品をダッシュボードでお知らせします。
-            </p>
-            <dl class="solve">
-              <dt>こんなお困りごとに</dt>
-              <dd>Excel の在庫数がいつの間にかずれる／間違えて直したら履歴が分からなくなった／発注のタイミングを逃す</dd>
-            </dl>
-            <h4>工夫した点</h4>
-            <ul class="points">
-              <li><b>在庫数は保存せず、記録から計算</b>：数字を二重に持たないので、ずれが起きません</li>
-              <li><b>在庫がマイナスにならない</b>：過去の日付で出庫しても、その後のどの日も足りるかを確かめます</li>
-              <li><b>取消は「逆向きの記録」を足す</b>：確定した記録は消さず、同じ取引は 1 回しか取り消せません</li>
-              <li><b>データベースでも守る</b>：制約と書き込みの順番待ちで、同時に操作しても数字が崩れません</li>
-            </ul>
-            <ul class="tags" aria-label="使った技術">
-              <li>Python</li><li>Streamlit</li><li>SQLite</li><li>SQLAlchemy</li><li>pandas</li><li>pytest</li>
-            </ul>
-            <ul class="facts">
-              <li><span>自動テスト</span>83 件（画面の結合テストを含む）</li>
-              <li><span>資料</span>要件定義書・基本設計書・DB 設計書（ER 図）・詳細設計書・テスト仕様書</li>
-            </ul>
-            <p class="code-link" data-repo="https://github.com/Root-gif4/portfolio02-inventory"></p>
-          </div>
-        </article>
-
-        <!-- 03 -->
-        <article class="work" id="work-03">
-          <div class="work-media">
-            <div class="gallery" data-gallery>
-              <button type="button" class="shot main" data-full="images/p03-board-dark.webp" data-caption="案件のボード表示（ダークモード）：見込み → 提案中 → 交渉中 → 受注／失注">
-                <img src="images/p03-board-dark.webp" width="1360" height="860" alt="顧客・案件管理システムの案件ボード" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p03-schedule-light.webp" data-caption="予定表：案件とタスクを開始日から期限までの帯で表示（ガントチャート）">
-                <img src="images/p03-schedule-light.webp" width="1360" height="860" alt="予定表（ガントチャート）" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p03-notice.webp" data-caption="期限のお知らせ：ログインしたときに、期限切れ・期限が近いタスクを知らせる">
-                <img src="images/p03-notice.webp" width="1360" height="860" alt="期限のお知らせのダイアログ" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p03-team-light.webp" data-caption="チームの状況（マネージャー向け）：メンバーごとの期限切れ・遅れそうなタスク">
-                <img src="images/p03-team-light.webp" width="1360" height="860" alt="チームの状況" loading="lazy">
-              </button>
-            </div>
-          </div>
-          <div class="work-body">
-            <p class="work-no">Portfolio 03 ・ Webシステム</p>
-            <h3><span class="nb">顧客・案件管理システム</span><span class="nb">（CRM）</span></h3>
-            <p class="work-catch"><span class="nb">顧客・商談・タスクを、</span><span class="nb">権限つきで 1 か所に</span></p>
-            <p>
-              小さな営業チームを想定した顧客管理です。顧客・案件・タスクを一か所で管理し、ダッシュボードで「期限切れのタスク」「今月締める案件」がひと目で分かります。3 段階の権限と操作履歴つきです。
-            </p>
-            <dl class="solve">
-              <dt>こんなお困りごとに</dt>
-              <dd>顧客情報が人ごとの Excel に散らばっている／だれが何を進めているか見えない／期限の抜けが起きる</dd>
-            </dl>
-            <h4>工夫した点</h4>
-            <ul class="points">
-              <li><b>権限の決まりを 1 か所に集約</b>：URL の番号を書き換えても、他人のデータは変更できません（テストで確認）</li>
-              <li><b>同時に編集しても上書きしない</b>：先に保存された内容を消さない仕組み（楽観的ロック）</li>
-              <li><b>だれが・いつ・何を変えたか</b>：操作履歴に変更の前後を残します</li>
-              <li><b>安全なログイン</b>：パスワードは復元できない形で保存し、続けて失敗するとロックします</li>
-            </ul>
-            <ul class="tags" aria-label="使った技術">
-              <li>React</li><li>TypeScript</li><li>FastAPI</li><li>PostgreSQL</li><li>REST API</li><li>Docker</li><li>pytest</li><li>Vitest</li>
-            </ul>
-            <ul class="facts">
-              <li><span>自動テスト</span>68 件（API 45・画面 23。権限・DB 制約を含む）</li>
-              <li><span>資料</span>要件定義書・基本設計書・DB 設計書・API 設計書（OpenAPI）・詳細設計書・テスト仕様書</li>
-            </ul>
-            <p class="code-link" data-repo="https://github.com/Root-gif4/portfolio03-crm"></p>
-          </div>
-        </article>
-
-        <!-- 07 -->
-        <article class="work reverse" id="work-07">
-          <div class="work-media">
-            <div class="gallery" data-gallery>
-              <button type="button" class="shot main" data-full="images/p07-calendar.webp" data-caption="お店のカレンダー：スタッフごとに横に並べた週の予約。予約をつかんで別の時間・日・担当へ動かすと、確認してから変更">
-                <img src="images/p07-calendar.webp" width="1360" height="860" alt="予約受付システムのお店用の週のカレンダー" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p07-booking.webp" data-caption="お客さんの Web 予約（スマホ）：メニュー → 担当 → 日時 の順に、今の段階だけを入力。空いている時間だけが出る">
-                <img src="images/p07-booking.webp" width="1320" height="880" alt="スマホの予約画面。メニュー、担当、日時を選ぶ段階" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p07-home.webp" data-caption="お店の紹介ページ：営業時間・場所・メニューと料金から、そのまま予約へ（写真は AI で作ったイメージ）">
-                <img src="images/p07-home.webp" width="1360" height="860" alt="見本の美容室の紹介ページ。写真は AI で作ったイメージ" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p07-today.webp" data-caption="今日の予約：件数と時間順の一覧。来店・無断キャンセルをその場で記録">
-                <img src="images/p07-today.webp" width="1360" height="860" alt="今日の予約の一覧" loading="lazy">
-              </button>
-            </div>
-          </div>
-          <div class="work-body">
-            <p class="work-no">Portfolio 07 ・ Webシステム</p>
-            <h3>予約受付システム</h3>
-            <p class="work-catch"><span class="nb">電話の予約を、</span><span class="nb">二重予約の起きない</span><span class="nb">Web 予約に</span></p>
-            <p>美容室・整体・教室など、予約を電話で受けている小さなお店を想定した予約システムです（見本は架空の美容室）。お客さんはスマホで空いている時間を見て予約し、届いたメールのリンクから自分で変更・取り消しができます。お店はカレンダーで予約を見て、電話の予約の登録や来店の記録をします。</p>
-            <dl class="solve">
-              <dt>こんなお困りごとに</dt>
-              <dd>営業中も電話の予約で手が止まる／紙の台帳で二重に予約を入れてしまった／前日の確認の連絡が負担</dd>
-            </dl>
-            <h4>工夫した点</h4>
-            <ul class="points">
-              <li><b>二重予約を 3 段で防ぐ</b>：空いていない時間は出さない、予約の直前に空きを計算し直す、それでも重なったらデータベースが止める。2 人が同時に同じ時間を取っても 1 件だけ入ることをテストで確認</li>
-              <li><b>お客さんのリンクを守る</b>：予約番号に秘密の文字列で作った署名を付け、番号だけ・書き換えたリンクでは開けません</li>
-              <li><b>前日のお知らせを自動で</b>：決めた時刻に、明日の予約へ 1 回だけメールを送ります。送れたかどうかは管理画面に出ます</li>
-              <li><b>予約した時の内容を残す</b>：あとでメニューや料金を変えても、過去の予約の内容は変わりません</li>
-            </ul>
-            <ul class="tags" aria-label="使った技術">
-              <li>React</li><li>TypeScript</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>SMTP（Mailpit）</li><li>pytest</li><li>Vitest</li>
-            </ul>
-            <ul class="facts">
-              <li><span>自動テスト</span>53 件（API 32・画面 21。同時予約・権限・メールを含む）</li>
-              <li><span>資料</span>要件定義書・基本設計書・DB 設計書（ER 図）・API 設計書（OpenAPI）・詳細設計書・テスト仕様書</li>
-            </ul>
-            <p class="code-link" data-repo="https://github.com/Root-gif4/portfolio07-reservation"></p>
-          </div>
-        </article>
-
-        <!-- 08 -->
-        <article class="work" id="work-08">
-          <div class="work-media">
-            <div class="gallery" data-gallery>
-              <button type="button" class="shot main" data-full="images/p08-today.webp" data-caption="今日の作業：発送待ち・配送中・請求待ち・入金待ちの件数と金額、止まっている注文と期限切れの請求書">
-                <img src="images/p08-today.webp" width="1360" height="860" alt="仕入れ・販売管理システムの今日の作業の画面" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p08-purchase.webp" data-caption="購入の連続入力：商品と値段を上で決め、下は注文番号とアカウントだけ。1 件でも誤りがあれば、どれも登録しない">
-                <img src="images/p08-purchase.webp" width="1360" height="860" alt="購入の連続入力の画面" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p08-invoice.webp" data-caption="請求書：着荷した注文を売り先ごとにまとめて発行。入金を記録して割り当てると、注文も「入金済み」に">
-                <img src="images/p08-invoice.webp" width="1360" height="860" alt="請求書の詳細の画面" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p08-profit.webp" data-caption="利益：売る額 − 支払った額 ＋ 獲得ポイント。月・アカウント・商品・売り先ごとに見られる">
-                <img src="images/p08-profit.webp" width="1360" height="860" alt="利益の画面。月ごとの棒グラフと内訳の表" loading="lazy">
-              </button>
-            </div>
-          </div>
-          <div class="work-body">
-            <p class="work-no">Portfolio 08 ・ Webシステム</p>
-            <h3>仕入れ・販売管理システム</h3>
-            <p class="work-catch"><span class="nb">購入から請求・入金・利益までを、</span><span class="nb">1 本の流れで</span></p>
-            <p>ネットのモールで商品を買い、買取店へまとめて売る小さな物販チームを想定した業務システムです（見本は架空のモールと買取店）。「どの注文が届いたか」「どれを請求したか」「どの入金がどの請求書の分か」「ポイントを入れていくら残ったか」を注文ごとの状態として持ち、止まっているものを毎朝の画面に出します。</p>
-            <dl class="solve">
-              <dt>こんなお困りごとに</dt>
-              <dd>表計算ソフトの注文表がどこまで進んだか分からない／入金と請求書の突き合わせに時間がかかる／ポイントを含めた本当の利益が見えない</dd>
-            </dl>
-            <h4>工夫した点</h4>
-            <ul class="points">
-              <li><b>注文の状態を 1 本の線にする</b>：発送待ち → 配送中 → 請求待ち → 請求済み → 入金済み。状態ごとにできる操作をサーバーで決め、データベースでも確かめます</li>
-              <li><b>お金の数字が食い違わない</b>：まとめて操作する注文や請求書をロックしてから確かめ、入金額や請求の残りを超えて割り当てられません</li>
-              <li><b>入力は速く、間違いは入れない</b>：連続入力は「全部入るか、何も入らないか」。だめな行を赤くして、理由を日本語で出します</li>
-              <li><b>消すより戻す</b>：請求書や割り当てを取り消すと注文の状態も戻り、だれがいつ何をしたかを記録に残します</li>
-            </ul>
-            <ul class="tags" aria-label="使った技術">
-              <li>React</li><li>TypeScript</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>pytest</li><li>Vitest</li>
-            </ul>
-            <ul class="facts">
-              <li><span>自動テスト</span>40 件（API 27・計算と画面 13。お金の計算・状態の決まり・消込を含む）</li>
-              <li><span>資料</span>要件定義書・基本設計書・DB 設計書（ER 図）・API 設計書（OpenAPI）・詳細設計書・テスト仕様書</li>
-              <li><span>ソース</span>実在の業務を参考にしているため、公開していません（画面・コード・データはすべて一から作った架空のものです）</li>
-            </ul>
-            <p class="code-link" data-repo=""></p>
-          </div>
-        </article>
-
-        <header class="group-head" id="daily">
-          <h3><span class="nb">身近な困りごとから</span><span class="nb">作ったアプリ</span></h3>
-          <p>こちらの 3 つは、身近な「面倒」「忘れる」「お金がかかる」を解決するために作り、実際に使いながら改良を続けているものです。画面のデータは架空の見本です。</p>
-        </header>
-
-        <!-- 04 -->
-        <article class="work reverse" id="work-04">
-          <div class="work-media">
-            <div class="gallery two" data-gallery>
-              <button type="button" class="shot main" data-full="images/p04-home.webp" data-caption="ホーム・先生に見せる画面・お薬（スマホ）：予約まであと何日か、今日のお薬、伝えたいことを大きな文字で">
-                <img src="images/p04-home.webp" width="1320" height="880" alt="通院ノートのホーム、先生に見せる画面、お薬の画面" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p04-notes.webp" data-caption="伝えたいこと・つぶやき（2 週間の体調グラフ）・先生に見せる画面のダークモード">
-                <img src="images/p04-notes.webp" width="1320" height="880" alt="伝えたいこと、つぶやき、ダークモードの先生に見せる画面" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p04-dark.webp" data-caption="ダークモード：スマホの設定に合わせて自動で切り替わる">
-                <img src="images/p04-dark.webp" width="1320" height="880" alt="ダークモードのホーム、お薬、つぶやき" loading="lazy">
-              </button>
-            </div>
-          </div>
-          <div class="work-body">
-            <p class="work-no">Portfolio 04 ・ スマホ用 Webアプリ</p>
-            <h3>通院ノート</h3>
-            <p class="work-catch"><span class="nb">診察で伝えたいことを整理し、</span><span class="nb">お薬と体調も記録</span></p>
-            <p>
-              病院に行く前に伝えたいことをまとめ、診察室では先生に見せやすい大きな文字の画面に切り替えられます。お薬の服薬チェック、体調のつぶやき、受診の記録、病院の情報もひとつに。データはスマホの中だけに保存します。
-            </p>
-            <dl class="solve">
-              <dt>こんなお困りごとに</dt>
-              <dd>診察で聞きたいことを忘れる／お薬をいつまで飲むのか分からなくなる／体調の変化をうまく伝えられない</dd>
-            </dl>
-            <h4>工夫した点</h4>
-            <ul class="points">
-              <li><b>お金をかけず、データを外に出さない</b>：サーバーも有料の API も使わず、病院の情報は Google マップからコピーして貼るだけで振り分け</li>
-              <li><b>診察室で使いやすい</b>：先生に見せる画面だけは白地・大きな文字。伝えたものはその場で印をつけられます</li>
-              <li><b>お薬の期間を自動で計算</b>：飲み始めと処方された数から飲み終わりを出し、同じお薬はまとめて続けられます</li>
-              <li><b>見本データで試せる</b>：見本のモードは本物のデータを読みも書きもしません</li>
-            </ul>
-            <ul class="tags" aria-label="使った技術">
-              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>localStorage</li><li>PWA</li><li>Node.js テスト</li>
-            </ul>
-            <ul class="facts">
-              <li><span>自動テスト</span>11 件（貼り付けの振り分け・日付・お薬の期間）</li>
-              <li><span>公開</span>Cloudflare Pages（スマホのホーム画面に追加して使う）</li>
-            </ul>
-            <p class="demo-link"><a class="btn btn-ghost" href="https://tuin-note.pages.dev/?demo" target="_blank" rel="noopener noreferrer"><span class="nb">見本データで</span><span class="nb">試す（スマホ向け）</span></a></p>
-            <p class="code-link" data-repo="https://github.com/Root-gif4/portfolio04-tsuuin-note"></p>
-          </div>
-        </article>
-
-        <!-- 05 -->
-        <article class="work" id="work-05">
-          <div class="work-media">
-            <div class="gallery two" data-gallery>
-              <button type="button" class="shot main" data-full="images/p05-home.webp" data-caption="ホーム・支出の一覧・登録（スマホ）：その月の合計、予算の残り、カテゴリ別の割合">
-                <img src="images/p05-home.webp" width="1320" height="880" alt="ふたり家計簿のホーム、支出の一覧、登録の画面" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p05-reports.webp" data-caption="レポート・予算・設定：月ごとの推移、カテゴリ別の予算と実績、ふたりのメンバー">
-                <img src="images/p05-reports.webp" width="1320" height="880" alt="レポート、予算、設定の画面" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p05-arch.webp" data-caption="構成：自宅の PC がサーバー。Tailscale を通ったふたりの端末だけが届く">
-                <img src="images/p05-arch.webp" width="1320" height="880" alt="ふたり家計簿の構成図。スマホから Tailscale を通って自宅 PC の Nginx、FastAPI、PostgreSQL へ" loading="lazy">
-              </button>
-            </div>
-          </div>
-          <div class="work-body">
-            <p class="work-no">Portfolio 05 ・ Webシステム（自宅サーバー）</p>
-            <h3>ふたり家計簿</h3>
-            <p class="work-catch"><span class="nb">ふたりの共同生活費を、</span><span class="nb">スマホからすぐ記録・共有</span></p>
-            <p>
-              2 人で暮らす家の家賃・食費・光熱費などを、それぞれのスマホから登録して共有する家計簿です。月別・カテゴリ別の集計、予算と実績の比較、レシート画像の保存ができます。クラウドの有料サービスは使わず、自宅の PC をサーバーにしました。
-            </p>
-            <dl class="solve">
-              <dt>こんなお困りごとに</dt>
-              <dd>共有の出費をどちらかがまとめて記録するのが大変／レシートがたまる／今月あといくら使えるか分からない</dd>
-            </dl>
-            <h4>工夫した点</h4>
-            <ul class="points">
-              <li><b>ログインなしでも安全に</b>：Tailscale が付ける利用者名をサーバーの許可リストと照合。偽の名前や PC の外からの接続が届かないことを実際に確認</li>
-              <li><b>データを外に出さない構成</b>：DB と API は外への出口のない内部ネットワークに置き、入口は 1 つだけ</li>
-              <li><b>止まっても戻せる</b>：毎日のバックアップ、空き容量の確認、失敗時の通知、定期的な復元テストまで自動化</li>
-              <li><b>使い方に合わせて削る</b>：共有の口座で払うので「誰が払ったか」「精算」は作らず、入力を速く</li>
-            </ul>
-            <ul class="tags" aria-label="使った技術">
-              <li>React</li><li>TypeScript</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker Compose</li><li>Nginx</li><li>Tailscale</li><li>PWA</li><li>Playwright</li>
-            </ul>
-            <ul class="facts">
-              <li><span>自動テスト</span>186 件（API 115・画面 63・E2E 8）</li>
-              <li><span>資料</span>API 仕様・ER 図・運用手順（バックアップ・復元）・セキュリティチェック</li>
-              <li><span>ソース</span>準備ができしだい公開します</li>
-            </ul>
-            <p class="code-link" data-repo=""></p>
-          </div>
-        </article>
-
-        <!-- 06 -->
-        <article class="work reverse" id="work-06">
-          <div class="work-media">
-            <div class="gallery" data-gallery>
-              <button type="button" class="shot main" data-full="images/p06-home.webp" data-caption="入力（PC）：「何のお金？」「どこから払った？」を選ぶだけで仕訳ができる。上に今年の所得の見込み">
-                <img src="images/p06-home.webp" width="1360" height="860" alt="確定申告ノートの入力画面" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p06-invoice.webp" data-caption="請求書：紙の見た目で確認。送付済みにすると売上、入金済みにすると回収を帳簿に自動で記録">
-                <img src="images/p06-invoice.webp" width="1360" height="860" alt="請求書の画面" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p06-report-dark.webp" data-caption="決算（ダークモード）：損益計算書と月別の売上。仕訳帳・総勘定元帳・決算書をシートに書き出せる">
-                <img src="images/p06-report-dark.webp" width="1360" height="860" alt="決算の画面" loading="lazy">
-              </button>
-              <button type="button" class="shot" data-full="images/p06-mobile.webp" data-caption="スマホでも同じ帳簿：入力・請求書・決算">
-                <img src="images/p06-mobile.webp" width="1320" height="880" alt="スマホの入力、請求書、決算の画面" loading="lazy">
-              </button>
-            </div>
-          </div>
-          <div class="work-body">
-            <p class="work-no">Portfolio 06 ・ Google スプレッドシート＋Apps Script</p>
-            <h3>確定申告ノート</h3>
-            <p class="work-catch"><span class="nb">帳簿・請求書・決算書を、</span><span class="nb">スプレッドシートだけで</span></p>
-            <p>
-              個人事業・副業の帳簿づけ、請求書・見積書の作成、年末の決算書の数字までを 1 つにまとめた Webアプリです。会計ソフトの月額料金をかけず、Google スプレッドシートと Apps Script だけで動き、スマホと PC で同じ帳簿を使えます。
-            </p>
-            <dl class="solve">
-              <dt>こんなお困りごとに</dt>
-              <dd>会計ソフトの月額が負担／請求書と帳簿を別々に入れている／簿記の用語が分からず手が止まる</dd>
-            </dl>
-            <h4>工夫した点</h4>
-            <ul class="points">
-              <li><b>簿記を知らなくても使える</b>：質問に答えるだけで、借方・貸方の仕訳を画面側で組み立てます</li>
-              <li><b>請求書と帳簿がつながる</b>：送付・入金に合わせて売上と回収を自動で記録。提案書 → 見積書 → 納品書 → 請求書 と写して作れます</li>
-              <li><b>Google なしでも確かめられる</b>：計算は画面、保存はサーバーに分け、見本用のしかけで画面だけを動かせます</li>
-              <li><b>本人だけが使える</b>：ウェブアプリは「自分だけ」。シートに書く値は数式として動かないようにしています</li>
-            </ul>
-            <ul class="tags" aria-label="使った技術">
-              <li>Google Apps Script</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Google スプレッドシート</li><li>Google ドライブ</li>
-            </ul>
-            <ul class="facts">
-              <li><span>主な機能</span>仕訳・按分・減価償却・源泉徴収・消費税（外税／内税）・請求書 PDF・決算書</li>
-              <li><span>資料</span>設置手順・使い方・セキュリティチェック</li>
-            </ul>
-            <p class="code-link" data-repo="https://github.com/Root-gif4/portfolio06-kakutei-note"></p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ===== できること ===== -->
-    <section id="skills" class="section alt">
-      <div class="wrap">
-        <header class="section-head">
-          <h2>できること</h2>
-        </header>
-        <dl class="skills">
-          <div>
-            <dt>データ処理・自動化</dt>
-            <dd>CSV・Excel 向けデータの整形、検証、照合、集計、レポート作成。毎月同じ手順でしている作業を、ボタンを押すだけにします。</dd>
-            <dd class="skill-tech">Python / pandas</dd>
-          </div>
-          <div>
-            <dt>業務アプリ・データベース</dt>
-            <dd>在庫・備品・受発注などの管理ツール。数字がずれない・記録が消えないデータベースの設計。</dd>
-            <dd class="skill-tech">SQLite / PostgreSQL / SQLAlchemy / Streamlit</dd>
-          </div>
-          <div>
-            <dt>Webシステム・API</dt>
-            <dd>ログイン・権限つきの業務Webシステム、REST API の設計と開発。スマホ表示やダークモードにも対応。</dd>
-            <dd class="skill-tech">React / TypeScript / FastAPI</dd>
-          </div>
-          <div>
-            <dt>品質・資料</dt>
-            <dd>自動テスト、設計書・操作マニュアル、20 項目のセキュリティチェック。ほかの人に引き継げる形で納品します。</dd>
-            <dd class="skill-tech">pytest / Vitest / pip-audit / npm audit</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- ===== 進め方 ===== -->
-    <section id="process" class="section">
-      <div class="wrap">
-        <header class="section-head">
-          <h2>進め方</h2>
-          <p>8 つの作品も、すべてこの流れで作りました。</p>
-        </header>
-        <ol class="steps">
-          <li><b>ヒアリング</b><span>今の業務の流れと、困っていることをうかがいます。</span></li>
-          <li><b>要件定義・設計</b><span>作るものと画面・データの形を資料にして、確認していただきます。</span></li>
-          <li><b>開発・自動テスト</b><span>決まりごとはテストで確かめながら作ります。</span></li>
-          <li><b>セキュリティチェック</b><span>20 項目を確認し、結果を表でお渡しします。</span></li>
-          <li><b>納品・使い方の説明</b><span>操作マニュアルつきでお渡しし、使い始めまでお手伝いします。</span></li>
-        </ol>
-        <p class="note">開発には AI（Claude Code）も活用し、設計・テスト・資料づくりを早く・丁寧に進めています。</p>
-      </div>
-    </section>
-
-    <!-- ===== ご相談 ===== -->
-    <section id="contact" class="section contact">
-      <div class="wrap">
-        <header class="section-head">
-          <h2>ご相談・お問い合わせ</h2>
-          <p>「こんなことはできる？」という段階でもかまいません。ご覧になった場所によって、窓口が分かれています。</p>
-        </header>
-
-        <div class="prep">
-          <h3><span class="nb">相談の前に</span><span class="nb">用意しておくと</span><span class="nb">早いもの</span></h3>
-          <p>なくてもご相談できます。分かる範囲で書いていただくと、最初のお返事で具体的なご提案ができます。</p>
-          <ul class="prep-list">
-            <li>今の作業の流れ（だれが・いつ・何を使って・どのくらい時間をかけているか）</li>
-            <li>使っているファイルの見本（お客様の名前や金額など、外に出せない情報は消したもの）</li>
-            <li>いつまでに使い始めたいか</li>
-            <li>予算感（決まっていなければ「相談して決めたい」でかまいません）</li>
-          </ul>
+    <section class="cta">
+      <div class="wrap cta-inner">
+        <div>
+          <h2><span class="nb">「これ、うちでもできる？」</span><span class="nb">からどうぞ</span></h2>
+          <p>作るものが決まっていなくてもかまいません。今の作業の流れを教えてください。</p>
         </div>
-
-        <div class="cw-note">
-          <h3>クラウドワークスからご覧の方</h3>
-          <p>クラウドワークスのメッセージからご連絡ください。</p>
-          <a class="btn btn-ghost" href="https://crowdworks.jp/public/employees/4675967" target="_blank" rel="noopener noreferrer">
-            <span class="nb">クラウドワークスの</span><span class="nb">プロフィールを開く</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
-          </a>
-        </div>
-
-        <div class="inquiry" id="inquiry">
-          <h3><span class="nb">それ以外からご覧の方：</span><span class="nb">お問い合わせフォーム</span></h3>
-          <p class="inquiry-lead">内容を確認して、メールでお返事します。項目はすべて入力してください。</p>
-
-          <ol class="iq-steps" aria-label="お問い合わせの手順">
-            <li data-for="input" aria-current="step"><span>1</span>入力</li>
-            <li data-for="confirm"><span>2</span>確認</li>
-            <li data-for="done"><span>3</span>完了</li>
-          </ol>
-
-          <form id="inquiryForm" class="iq-form" data-endpoint="https://script.google.com/macros/s/AKfycbyyH8TYLbgGb-Kft6AIEvootwQOt7lkKWSTxROyoYEQdYnm0iYZGC38ECX-nEQuhZt1/exec" novalidate>
-            <div class="iq-step" data-step="input">
-              <p class="iq-off" hidden>問い合わせフォームは準備中です。お手数ですが、クラウドワークスからご連絡ください。</p>
-              <div class="iq-field">
-                <label for="iqName">お名前</label>
-                <input id="iqName" name="name" type="text" autocomplete="name" maxlength="50" placeholder="ニックネームでもかまいません" required>
-                <p class="iq-err" id="iqNameErr"></p>
-              </div>
-              <div class="iq-field">
-                <label for="iqEmail">メールアドレス</label>
-                <input id="iqEmail" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" placeholder="お返事の送り先" required>
-                <p class="iq-err" id="iqEmailErr"></p>
-              </div>
-              <div class="iq-row">
-                <div class="iq-field">
-                  <label for="iqKind">ご相談の種類</label>
-                  <select id="iqKind" name="kind" required>
-                    <option value="">選んでください</option>
-                    <option>システム開発</option>
-                    <option>業務の自動化（CSV・Excel・スプレッドシートなど）</option>
-                    <option>Webサイト・Webアプリ</option>
-                    <option>その他</option>
-                  </select>
-                  <p class="iq-err" id="iqKindErr"></p>
-                </div>
-                <div class="iq-field">
-                  <label for="iqBudget">予算感</label>
-                  <select id="iqBudget" name="budget" required>
-                    <option value="">選んでください</option>
-                    <option>5万円未満</option>
-                    <option>5万〜10万円</option>
-                    <option>10万〜30万円</option>
-                    <option>30万〜50万円</option>
-                    <option>50万円以上</option>
-                    <option>未定・相談して決めたい</option>
-                  </select>
-                  <p class="iq-err" id="iqBudgetErr"></p>
-                </div>
-              </div>
-              <div class="iq-field">
-                <label for="iqMessage">お問い合わせ内容</label>
-                <textarea id="iqMessage" name="message" rows="8" maxlength="3000" required placeholder="例）&#10;・毎月、ネットショップの注文 CSV を Excel で集計していて、1 回 2 時間ほどかかっています&#10;・ボタンひとつで、月別・商品別の表が出るようにしたいです&#10;・使っているもの：Excel、Google スプレッドシート&#10;・希望の時期：来月中ごろまで"></textarea>
-                <p class="iq-hint"><span id="iqCount">0</span> / 3000 文字</p>
-                <p class="iq-err" id="iqMessageErr"></p>
-              </div>
-              <div class="iq-trap" aria-hidden="true">
-                <label for="iqWebsite">この欄は空のままにしてください</label>
-                <input id="iqWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
-              </div>
-              <div class="iq-field iq-agree">
-                <label class="check"><input id="iqAgree" name="agree" type="checkbox" required> <span><a href="privacy.html" target="_blank" rel="noopener">個人情報の取り扱いについて</a>を読み、同意します</span></label>
-                <p class="iq-err" id="iqAgreeErr"></p>
-              </div>
-              <button type="submit" class="btn btn-primary btn-lg iq-main">確認する</button>
-            </div>
-
-            <div class="iq-step" data-step="confirm" hidden>
-              <h4 tabindex="-1" id="iqConfirmTitle">入力内容の確認</h4>
-              <p class="iq-hint">この内容で送ります。直すときは「修正する」を押してください。</p>
-              <dl class="iq-review">
-                <dt>お名前</dt><dd data-show="name"></dd>
-                <dt>メールアドレス</dt><dd data-show="email"></dd>
-                <dt>ご相談の種類</dt><dd data-show="kind"></dd>
-                <dt>予算感</dt><dd data-show="budget"></dd>
-                <dt>お問い合わせ内容</dt><dd data-show="message" class="multi"></dd>
-                <dt>個人情報の取り扱い</dt><dd>同意する</dd>
-              </dl>
-              <p class="iq-err iq-send-err" id="iqSendErr" role="alert"></p>
-              <div class="iq-actions">
-                <button type="button" class="btn btn-ghost btn-lg" id="iqBack">修正する</button>
-                <button type="button" class="btn btn-primary btn-lg" id="iqSend">送信する</button>
-              </div>
-            </div>
-
-            <div class="iq-step" data-step="done" hidden>
-              <h4 tabindex="-1" id="iqDoneTitle">お問い合わせを受け付けました</h4>
-              <p>ありがとうございます。内容を確認して、入力いただいたメールアドレスにお返事します。<span id="iqNo"></span></p>
-            </div>
-          </form>
-        </div>
+        <a class="btn btn-primary btn-big" href="/contact/">相談のしかたを見る</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-grid">
-      <div class="footer-brand">
+      <div>
         <p class="footer-name">れおん</p>
         <p>CSV・在庫・顧客・予約・帳簿の業務システムを作っています。</p>
       </div>
-      <nav class="footer-links" aria-label="このページの中">
-        <p class="footer-head">このページ</p>
+      <nav class="footer-links" aria-label="フッターの案内">
+        <p class="footer-head">ページ</p>
         <ul>
-          <li><a href="#works">作品</a></li>
-          <li><a href="#skills">できること</a></li>
-          <li><a href="#process">進め方</a></li>
+          <li><a href="/works/">作品</a></li>
+          <li><a href="/about/">できること・進め方</a></li>
         </ul>
       </nav>
       <div class="footer-links">
         <p class="footer-head">ご相談</p>
         <ul>
-          <li><a href="#inquiry">お問い合わせフォーム</a></li>
+          <li><a href="/contact/#inquiry">お問い合わせフォーム</a></li>
           <li><a href="https://crowdworks.jp/public/employees/4675967" target="_blank" rel="noopener noreferrer">クラウドワークスのプロフィール</a></li>
         </ul>
       </div>
     </div>
     <div class="wrap footer-bottom">
-      <p><a href="privacy.html">個人情報の取り扱いについて</a></p>
+      <p><a href="/privacy/">個人情報の取り扱いについて</a></p>
       <p>掲載している画面のデータは、すべて架空のものです。</p>
       <p>© 2026 れおん</p>
     </div>
   </footer>
 
-  <dialog id="viewer" class="viewer" aria-label="画面写真の拡大">
-    <button type="button" class="viewer-close" aria-label="閉じる">×</button>
-    <button type="button" class="viewer-nav prev" aria-label="前の写真">‹</button>
-    <figure>
-      <img id="viewerImg" alt="">
-      <figcaption id="viewerCap"></figcaption>
-    </figure>
-    <button type="button" class="viewer-nav next" aria-label="次の写真">›</button>
-  </dialog>
-
-  <script src="script.js" defer></script>
+  <script src="/script.js" defer></script>
+  <script src="/demos.js" defer></script>
 </body>
 </html>

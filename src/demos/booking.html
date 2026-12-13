@@ -1,0 +1,18 @@
+<div class="demo demo-booking" data-demo="booking">
+  <fieldset class="bk-slots">
+    <legend>カット（1 時間）・担当 山本 さくら</legend>
+    <label><input type="radio" name="bk" value="10:00"><span>10:00</span></label>
+    <label><input type="radio" name="bk" value="11:00"><span>11:00</span></label>
+    <label><input type="radio" name="bk" value="14:00" checked><span>14:00</span></label>
+    <label><input type="radio" name="bk" value="15:00"><span>15:00</span></label>
+  </fieldset>
+  <div class="demo-actions">
+    <button type="button" class="btn btn-primary" data-run><span class="nb">ふたり同時に</span><span class="nb">予約してみる</span></button>
+    <button type="button" class="btn btn-ghost" data-reset>予約を空にする</button>
+  </div>
+  <div class="bk-lanes">
+    <div class="bk-lane" data-lane="0"><b>見本さん</b><ol><li>空きを見る</li><li>予約の直前に計算し直す</li><li data-result>結果</li></ol></div>
+    <div class="bk-lane" data-lane="1"><b>例題さん</b><ol><li>空きを見る</li><li>予約の直前に計算し直す</li><li data-result>結果</li></ol></div>
+  </div>
+  <p class="demo-say" role="status"><img src="/images/brand.webp" width="48" height="48" alt=""><span data-say>時間を選んで、ボタンを押してください。入る予約は、かならず 1 件だけです。</span></p>
+</div>

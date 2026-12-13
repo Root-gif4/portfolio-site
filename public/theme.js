@@ -6,4 +6,5 @@
     t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
   }
   document.documentElement.dataset.theme = t
+  document.documentElement.classList.add('js') // プログラムが動くときだけ、動き・絞り込みを使う
 })()

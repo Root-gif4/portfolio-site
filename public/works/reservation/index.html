@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>予約受付システム｜れおん</title>
+  <meta name="description" content="電話の予約を、二重予約の起きないWeb予約に。美容室・整体・教室など、予約を電話で受けている小さなお店を想定した予約システムです（見本は架空の美容室）。お客さんはスマホで空いている時間を…">
+  <link rel="canonical" href="https://reon-portfolio.pages.dev/works/reservation/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://reon-portfolio.pages.dev/works/reservation/">
+  <meta property="og:site_name" content="れおん ポートフォリオ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="予約受付システム｜れおん">
+  <meta property="og:description" content="電話の予約を、二重予約の起きないWeb予約に。美容室・整体・教室など、予約を電話で受けている小さなお店を想定した予約システムです（見本は架空の美容室）。お客さんはスマホで空いている時間を…">
+  <meta property="og:image" content="https://reon-portfolio.pages.dev/images/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="れおん 業務システム開発ポートフォリオ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/images/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/theme.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="れおん トップページへ">
+        <img class="brand-mark" src="/images/brand.webp" width="36" height="36" alt="">
+        <span>れおん<small>Portfolio</small></span>
+      </a>
+      <nav class="nav" aria-label="ページの案内">
+        <a href="/works/" aria-current="page">作品</a>
+        <a href="/about/">できること・進め方</a>
+        <a href="/contact/">ご相談</a>
+      </nav>
+      <button class="theme-toggle" type="button" id="themeToggle" aria-label="ライトモード・ダークモードを切り替える">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <article data-gallery>
+      <header class="work-head">
+        <div class="wrap">
+          <p class="crumb"><a href="/works/">作品</a></p>
+          <div class="work-head-grid">
+            <div>
+              <h1>予約受付システム</h1>
+              <p class="work-catch"><span class="nb">電話の予約を、</span><span class="nb">二重予約の起きない</span><span class="nb">Web予約に</span></p>
+            </div>
+            <div>
+              <p class="work-desc">美容室・整体・教室など、予約を電話で受けている小さなお店を想定した予約システムです（見本は架空の美容室）。お客さんはスマホで空いている時間を見て予約し、届いたメールのリンクから自分で変更・取り消しができます。お店はカレンダーで予約を見て、電話の予約の登録や来店の記録をします。</p>
+              <div class="hero-actions"><a class="btn btn-primary" href="#try">しくみを触ってみる</a><a class="btn btn-ghost" href="https://github.com/Root-gif4/portfolio07-reservation" target="_blank" rel="noopener noreferrer"><span class="nb">コードと設計書を見る</span><span class="nb">（GitHub）</span><svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div>
+            </div>
+          </div>
+          <figure class="work-main"><button type="button" class="shot" data-full="/images/p07-calendar.webp" data-caption="お店のカレンダー：スタッフごとに横に並べた週の予約。予約をつかんで別の時間・日・担当へ動かすと、確認してから変更"><img class="vt-reservation" src="/images/p07-calendar.webp" width="1360" height="860" alt="予約受付システムのお店用の週のカレンダー"></button><figcaption>お店のカレンダー：スタッフごとに横に並べた週の予約。予約をつかんで別の時間・日・担当へ動かすと、確認してから変更</figcaption></figure>
+        </div>
+      </header>
+
+      <section class="section">
+        <div class="wrap">
+          <h2><span class="nb">何が、</span><span class="nb">どう変わるか</span></h2>
+          <div class="change">
+            <p class="change-head" aria-hidden="true"><span>今まで</span><span>これから</span></p>
+            <ul data-change>
+              <li><span class="was"><em>今まで</em>営業中に電話を取り、台帳に書く</span><i aria-hidden="true"></i><span class="now"><em>これから</em>お客さんがスマホで空きを見て、自分で予約</span></li>
+              <li><span class="was"><em>今まで</em>変更や取り消しも電話で受ける</span><i aria-hidden="true"></i><span class="now"><em>これから</em>メールのリンクから、お客さんが自分で変更</span></li>
+              <li><span class="was"><em>今まで</em>前の日に、1&nbsp;件ずつ確認の連絡</span><i aria-hidden="true"></i><span class="now"><em>これから</em>前日のお知らせメールを自動で送る</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="try">
+        <div class="wrap try-grid">
+          <div>
+            <h2><span class="nb">ふたり同時に、</span><span class="nb">予約してみる</span></h2>
+            <p>予約の直前に空きを計算し直し、それでも重なったときはデータベースが 2&nbsp;件目を断ります。</p>
+            <p class="demo-note">しくみを伝えるための小さな見本です。実物の画面は、下の写真をご覧ください。</p>
+          </div>
+<div class="demo demo-booking" data-demo="booking">
+  <fieldset class="bk-slots">
+    <legend>カット（1&nbsp;時間）・担当 山本 さくら</legend>
+    <label><input type="radio" name="bk" value="10:00"><span>10:00</span></label>
+    <label><input type="radio" name="bk" value="11:00"><span>11:00</span></label>
+    <label><input type="radio" name="bk" value="14:00" checked><span>14:00</span></label>
+    <label><input type="radio" name="bk" value="15:00"><span>15:00</span></label>
+  </fieldset>
+  <div class="demo-actions">
+    <button type="button" class="btn btn-primary" data-run><span class="nb">ふたり同時に</span><span class="nb">予約してみる</span></button>
+    <button type="button" class="btn btn-ghost" data-reset>予約を空にする</button>
+  </div>
+  <div class="bk-lanes">
+    <div class="bk-lane" data-lane="0"><b>見本さん</b><ol><li>空きを見る</li><li>予約の直前に計算し直す</li><li data-result>結果</li></ol></div>
+    <div class="bk-lane" data-lane="1"><b>例題さん</b><ol><li>空きを見る</li><li>予約の直前に計算し直す</li><li data-result>結果</li></ol></div>
+  </div>
+  <p class="demo-say" role="status"><img src="/images/brand.webp" width="48" height="48" alt=""><span data-say>時間を選んで、ボタンを押してください。入る予約は、かならず 1&nbsp;件だけです。</span></p>
+</div>
+
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <h2>画面</h2>
+          <p class="section-text">押すと大きく表示されます。</p>
+          <div class="screens n3">
+          <figure class="screen" data-rise><button type="button" class="shot" data-full="/images/p07-booking.webp" data-caption="お客さんの Web 予約（スマホ）：メニュー → 担当 → 日時 の順に、今の段階だけを入力。空いている時間だけが出る"><img src="/images/p07-booking.webp" width="1320" height="880" alt="スマホの予約画面。メニュー、担当、日時を選ぶ段階" loading="lazy"></button><figcaption><b>お客さんの Web 予約（スマホ）</b>メニュー → 担当 → 日時 の順に、今の段階だけを入力。空いている時間だけが出る</figcaption></figure>
+          <figure class="screen" data-rise><button type="button" class="shot" data-full="/images/p07-home.webp" data-caption="お店の紹介ページ：営業時間・場所・メニューと料金から、そのまま予約へ（写真は AI で作ったイメージ）"><img src="/images/p07-home.webp" width="1360" height="860" alt="見本の美容室の紹介ページ。写真は AI で作ったイメージ" loading="lazy"></button><figcaption><b>お店の紹介ページ</b>営業時間・場所・メニューと料金から、そのまま予約へ（写真は AI で作ったイメージ）</figcaption></figure>
+          <figure class="screen" data-rise><button type="button" class="shot" data-full="/images/p07-today.webp" data-caption="今日の予約：件数と時間順の一覧。来店・無断キャンセルをその場で記録"><img src="/images/p07-today.webp" width="1360" height="860" alt="今日の予約の一覧" loading="lazy"></button><figcaption><b>今日の予約</b>件数と時間順の一覧。来店・無断キャンセルをその場で記録</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section rule">
+        <div class="wrap point-grid">
+          <h2>工夫した点</h2>
+          <dl class="points">
+            <div><dt>二重予約を 3&nbsp;段で防ぐ</dt><dd>空いていない時間は出さない、予約の直前に空きを計算し直す、それでも重なったらデータベースが止める。2&nbsp;人が同時に同じ時間を取っても 1&nbsp;件だけ入ることをテストで確認</dd></div>
+            <div><dt>お客さんのリンクを守る</dt><dd>予約番号に秘密の文字列で作った署名を付け、番号だけ・書き換えたリンクでは開けません</dd></div>
+            <div><dt>前日のお知らせを自動で</dt><dd>決めた時刻に、明日の予約へ 1&nbsp;回だけメールを送ります。送れたかどうかは管理画面に出ます</dd></div>
+            <div><dt>予約した時の内容を残す</dt><dd>あとでメニューや料金を変えても、過去の予約の内容は変わりません</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section rule">
+        <div class="wrap point-grid">
+          <h2>作品の詳細</h2>
+          <dl class="spec">
+            <div><dt>種類</dt><dd>Webシステム</dd></div>
+            <div><dt>使った技術</dt><dd>React、TypeScript、FastAPI、PostgreSQL、Docker、SMTP（Mailpit）、pytest、Vitest</dd></div>
+            <div><dt>自動テスト</dt><dd>53&nbsp;件（API 32・画面 21。同時予約・権限・メールを含む）</dd></div>
+            <div><dt>資料</dt><dd>要件定義書・基本設計書・DB 設計書（ER 図）・API 設計書（OpenAPI）・詳細設計書・テスト仕様書</dd></div>
+          </dl>
+        </div>
+      </section>
+    </article>
+
+    <nav class="next" aria-label="次の作品">
+      <a class="wrap" href="/works/csv-tool/">
+        <span class="next-text"><span>次の作品</span><b><span class="nb">毎月の CSV を、</span><span class="nb">Excel で</span><span class="nb">手直ししている</span></b><span>業務データ処理ツール</span></span>
+        <img class="vt-csv-tool" src="/images/p01-dashboard-dark.webp" width="1320" height="820" alt="" loading="lazy">
+      </a>
+    </nav>
+
+    <section class="cta">
+      <div class="wrap cta-inner">
+        <div>
+          <h2><span class="nb">「これ、うちでもできる？」</span><span class="nb">からどうぞ</span></h2>
+          <p>作るものが決まっていなくてもかまいません。今の作業の流れを教えてください。</p>
+        </div>
+        <a class="btn btn-primary btn-big" href="/contact/">相談のしかたを見る</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-name">れおん</p>
+        <p>CSV・在庫・顧客・予約・帳簿の業務システムを作っています。</p>
+      </div>
+      <nav class="footer-links" aria-label="フッターの案内">
+        <p class="footer-head">ページ</p>
+        <ul>
+          <li><a href="/works/">作品</a></li>
+          <li><a href="/about/">できること・進め方</a></li>
+        </ul>
+      </nav>
+      <div class="footer-links">
+        <p class="footer-head">ご相談</p>
+        <ul>
+          <li><a href="/contact/#inquiry">お問い合わせフォーム</a></li>
+          <li><a href="https://crowdworks.jp/public/employees/4675967" target="_blank" rel="noopener noreferrer">クラウドワークスのプロフィール</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p><a href="/privacy/">個人情報の取り扱いについて</a></p>
+      <p>掲載している画面のデータは、すべて架空のものです。</p>
+      <p>© 2026 れおん</p>
+    </div>
+  </footer>
+
+  <dialog id="viewer" class="viewer" aria-label="画面写真の拡大">
+    <button type="button" class="viewer-close" aria-label="閉じる">×</button>
+    <button type="button" class="viewer-nav prev" aria-label="前の写真">‹</button>
+    <figure>
+      <img id="viewerImg" alt="">
+      <figcaption id="viewerCap"></figcaption>
+    </figure>
+    <button type="button" class="viewer-nav next" aria-label="次の写真">›</button>
+  </dialog>
+
+  <script src="/script.js" defer></script>
+  <script src="/demos.js" defer></script>
+</body>
+</html>

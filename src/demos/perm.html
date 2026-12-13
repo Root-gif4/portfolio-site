@@ -1,0 +1,21 @@
+<div class="demo demo-perm" data-demo="perm">
+  <fieldset class="seg">
+    <legend>ログインしている人</legend>
+    <label><input type="radio" name="pm" value="admin"><span>管理者</span></label>
+    <label><input type="radio" name="pm" value="manager"><span>マネージャー</span></label>
+    <label><input type="radio" name="pm" value="member" checked><span>メンバー</span></label>
+  </fieldset>
+  <fieldset class="seg">
+    <legend>開いている案件</legend>
+    <label><input type="radio" name="po" value="mine"><span>自分が担当</span></label>
+    <label><input type="radio" name="po" value="other" checked><span>ほかの人が担当</span></label>
+  </fieldset>
+  <ul class="pm-list">
+    <li data-can="view"><span>案件を見る</span><b></b></li>
+    <li data-can="edit"><span>案件を変える</span><b></b></li>
+    <li data-can="del"><span>案件を削除する</span><b></b></li>
+    <li data-can="log"><span>操作履歴を見る</span><b></b></li>
+    <li data-can="user"><span>利用者を管理する</span><b></b></li>
+  </ul>
+  <p class="demo-say" role="status"><img src="/images/brand.webp" width="48" height="48" alt=""><span data-say></span></p>
+</div>

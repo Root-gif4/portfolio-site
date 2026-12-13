@@ -1,4 +1,4 @@
-// ライト／ダークの切り替えと、画面写真の拡大表示
+// 全ページ共通：ライト／ダークの切り替え・画面に入ったときの動き・作品の絞り込み・写真の拡大・問い合わせフォーム
 ;(function () {
   'use strict'
 
@@ -11,17 +11,64 @@
     try { localStorage.setItem('pf-theme', next) } catch (e) { /* 保存できなくても切り替えはする */ }
   })
 
-  // ---- ソースコードのリンク（data-repo に URL を書くと表示される） ----
-  document.querySelectorAll('.code-link').forEach(function (p) {
-    var url = p.getAttribute('data-repo')
-    if (!url || !/^https:\/\/github\.com\//.test(url)) { p.remove(); return }
-    var a = document.createElement('a')
-    a.href = url
-    a.target = '_blank'
-    a.rel = 'noopener noreferrer'
-    a.textContent = 'ソースコード・設計書を見る（GitHub）'
-    p.appendChild(a)
-  })
+  // ---- 前の 1 ページだったころのアドレス（/#contact など）から来た人を、新しいページへ ----
+  if (location.pathname === '/' && location.hash) {
+    var OLD = {
+      '#works': '/works/', '#skills': '/about/', '#process': '/about/', '#contact': '/contact/', '#inquiry': '/contact/#inquiry', '#daily': '/works/',
+      '#work-01': '/works/csv-tool/', '#work-02': '/works/inventory/', '#work-03': '/works/crm/', '#work-04': '/works/clinic-note/',
+      '#work-05': '/works/household-ledger/', '#work-06': '/works/tax-note/', '#work-07': '/works/reservation/', '#work-08': '/works/resale-ops/'
+    }
+    if (Object.prototype.hasOwnProperty.call(OLD, location.hash)) { location.replace(OLD[location.hash]); return }
+  }
+
+  // ---- 画面に入ったら 1 回だけ動かす（今まで→これから・進め方の線・写真） ----
+  var rise = document.querySelectorAll('[data-rise], [data-change], [data-draw]')
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target) } })
+    }, { rootMargin: '0px 0px -12% 0px' })
+    rise.forEach(function (el) { io.observe(el) })
+  } else rise.forEach(function (el) { el.classList.add('in') })
+
+  // ---- トップ：困りごとに合わせて、横の写真を替える ----
+  var wl = document.querySelector('[data-worries]')
+  if (wl) {
+    var links = wl.querySelectorAll('a')
+    var stage = document.querySelectorAll('.wl-stage img')
+    var pick = function (a) {
+      links.forEach(function (x) { x.classList.toggle('on', x === a) })
+      stage.forEach(function (im, i) { im.hidden = String(i) !== a.getAttribute('data-i') })
+    }
+    links.forEach(function (a) {
+      a.addEventListener('mouseenter', function () { pick(a) })
+      a.addEventListener('focus', function () { pick(a) })
+    })
+    pick(links[0])
+  }
+
+  // ---- 作品の一覧：絞り込み ----
+  var filter = document.querySelector('[data-filter]')
+  if (filter) {
+    var items = document.querySelectorAll('[data-items] > li')
+    var apply = function (cat) {
+      var n = 0
+      filter.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-cat') === cat)) })
+      items.forEach(function (li) {
+        var on = !cat || li.getAttribute('data-cats').split(' ').indexOf(cat) >= 0
+        li.hidden = !on
+        if (on) n++
+      })
+      document.querySelector('[data-count]').textContent = cat ? n + ' 作品' : ''
+    }
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)')
+    filter.addEventListener('click', function (e) {
+      var b = e.target.closest('button')
+      if (!b) return
+      var cat = b.getAttribute('data-cat')
+      if (document.startViewTransition && !calm.matches) document.startViewTransition(function () { apply(cat) })
+      else apply(cat)
+    })
+  }
 
   // ---- 写真の拡大表示 ----
   var viewer = document.getElementById('viewer')

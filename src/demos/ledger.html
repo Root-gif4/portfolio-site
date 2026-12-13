@@ -1,0 +1,27 @@
+<div class="demo demo-ledger" data-demo="ledger">
+  <fieldset class="seg">
+    <legend>何のお金？</legend>
+    <label><input type="radio" name="la" value="通信費" data-yen="7700" checked><span>スマホ代</span></label>
+    <label><input type="radio" name="la" value="新聞図書費" data-yen="3300"><span>技術書</span></label>
+    <label><input type="radio" name="la" value="旅費交通費" data-yen="860"><span>電車代</span></label>
+  </fieldset>
+  <fieldset class="seg">
+    <legend>どこから払った？</legend>
+    <label><input type="radio" name="lp" value="事業主借" checked><span>個人のお金</span></label>
+    <label><input type="radio" name="lp" value="普通預金"><span>事業用口座</span></label>
+    <label><input type="radio" name="lp" value="未払金"><span>クレジットカード</span></label>
+    <label><input type="radio" name="lp" value="現金"><span>現金</span></label>
+  </fieldset>
+  <fieldset class="seg">
+    <legend>仕事で使った割合</legend>
+    <label><input type="radio" name="lr" value="50" checked><span>半分</span></label>
+    <label><input type="radio" name="lr" value="100"><span>全部</span></label>
+  </fieldset>
+  <div class="demo-scroll">
+    <table class="lg-out"><caption>できあがる仕訳</caption>
+      <thead><tr><th scope="col">借方</th><th scope="col">金額</th><th scope="col">貸方</th><th scope="col">金額</th></tr></thead>
+      <tbody data-lines></tbody>
+    </table>
+  </div>
+  <p class="demo-say" role="status"><img src="/images/brand.webp" width="48" height="48" alt=""><span data-say></span></p>
+</div>

@@ -1,0 +1,26 @@
+<div class="demo demo-csv" data-demo="csv">
+  <div class="demo-bar">
+    <p class="demo-file">受注.csv<span>5 行</span></p>
+    <button type="button" class="btn btn-primary" data-run>この CSV を整える</button>
+  </div>
+  <div class="demo-scroll">
+    <table>
+      <thead><tr><th scope="col">行</th><th scope="col">注文日</th><th scope="col">商品</th><th scope="col">金額</th><th scope="col">結果</th></tr></thead>
+      <tbody>
+        <tr data-ok><td>2</td><td data-fix="2026-10-03">2026年10月3日</td><td data-fix="TB-020">ＴＢ－０２０</td><td data-fix="2750">2,750円</td><td class="st" data-status="直した"></td></tr>
+        <tr data-ok><td>3</td><td data-fix="2026-10-03">2026/10/3</td><td>TS-001</td><td data-fix="7440">７，４４０</td><td class="st" data-status="直した"></td></tr>
+        <tr data-ok><td>4</td><td data-fix="2026-10-04">2026/10/4</td><td>NB-500</td><td>2640</td><td class="st" data-status="直した"></td></tr>
+        <tr data-dup><td>5</td><td data-fix="2026-10-04">2026/10/4</td><td>NB-500</td><td>2640</td><td class="st" data-status="重複"></td></tr>
+        <tr data-ng><td>6</td><td data-fix="2026-10-05">2026/10/05</td><td>MG-010</td><td class="empty">（空）</td><td class="st" data-status="金額なし"></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="csv-result">
+    <div class="csv-bars" aria-hidden="true">
+      <p><span>TS-001</span><i data-w="1"></i><b data-n="7440">0</b></p>
+      <p><span>TB-020</span><i data-w="0.37"></i><b data-n="2750">0</b></p>
+      <p><span>NB-500</span><i data-w="0.355"></i><b data-n="2640">0</b></p>
+    </div>
+    <p class="demo-say" role="status"><img src="/images/brand.webp" width="48" height="48" alt=""><span data-say>書き方がばらばらで、このままでは集計できません。</span></p>
+  </div>
+</div>
